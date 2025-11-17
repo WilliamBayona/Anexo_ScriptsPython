@@ -1,0 +1,1588 @@
+﻿Estacion;Anio;Mes;PromedioMes;Nivel;Contaminante
+Carvajal - Sevillana;2020;1;21.31179486;Media;O₃
+Centro de Alto Rendimiento;2020;1;34.0333791;Alta;O₃
+Guaymaral;2020;1;26.51197595;Media;O₃
+Kennedy;2020;1;40.90503424;Alta;O₃
+Las Ferias;2020;1;22.89248804;Media;O₃
+MinAmbiente;2020;1;18.80974491;Baja;O₃
+Puente Aranda;2020;1;19.38737805;Baja;O₃
+Móvil Fontibón;2020;1;28.81443918;Alta;O₃
+San Cristóbal;2020;1;26.29675548;Media;O₃
+Suba;2020;1;28.27175492;Alta;O₃
+Tunal;2020;1;18.89046761;Baja;O₃
+Usaquén;2020;1;34.35690431;Alta;O₃
+Carvajal - Sevillana;2020;2;20.50590449;Media;O₃
+Centro de Alto Rendimiento;2020;2;36.1393039;Alta;O₃
+Guaymaral;2020;2;29.13041659;Alta;O₃
+Kennedy;2020;2;39.1423259;Alta;O₃
+Las Ferias;2020;2;23.87301674;Media;O₃
+MinAmbiente;2020;2;40.14633982;Alta;O₃
+Puente Aranda;2020;2;19.57795714;Media;O₃
+Móvil Fontibón;2020;2;32.29641316;Alta;O₃
+San Cristóbal;2020;2;25.8144763;Media;O₃
+Suba;2020;2;31.17368497;Alta;O₃
+Tunal;2020;2;29.27406069;Alta;O₃
+Usaquén;2020;2;32.36540516;Alta;O₃
+Carvajal - Sevillana;2020;3;35.48211632;Alta;O₃
+Centro de Alto Rendimiento;2020;3;59.94818828;Alta;O₃
+Guaymaral;2020;3;50.60749956;Alta;O₃
+Kennedy;2020;3;56.65275;Alta;O₃
+Las Ferias;2020;3;41.45551386;Alta;O₃
+MinAmbiente;2020;3;42.20735771;Alta;O₃
+Puente Aranda;2020;3;32.01476816;Alta;O₃
+Móvil Fontibón;2020;3;52.65031026;Alta;O₃
+San Cristóbal;2020;3;37.51711875;Alta;O₃
+Suba;2020;3;51.80715426;Alta;O₃
+Tunal;2020;3;39.5033558;Alta;O₃
+Usaquén;2020;3;58.74769241;Alta;O₃
+Carvajal - Sevillana;2020;4;31.52915966;Alta;O₃
+Centro de Alto Rendimiento;2020;4;52.42722665;Alta;O₃
+Guaymaral;2020;4;36.48957886;Alta;O₃
+Kennedy;2020;4;42.54984454;Alta;O₃
+Las Ferias;2020;4;38.20320853;Alta;O₃
+MinAmbiente;2020;4;37.29644615;Alta;O₃
+Puente Aranda;2020;4;25.1715178;Media;O₃
+Móvil Fontibón;2020;4;42.41766516;Alta;O₃
+San Cristóbal;2020;4;39.67858078;Alta;O₃
+Suba;2020;4;40.49403357;Alta;O₃
+Tunal;2020;4;32.68960167;Alta;O₃
+Usaquén;2020;4;46.76705746;Alta;O₃
+Carvajal - Sevillana;2020;5;13.87613725;Baja;O₃
+Centro de Alto Rendimiento;2020;5;29.82559891;Alta;O₃
+Guaymaral;2020;5;22.74935007;Media;O₃
+Kennedy;2020;5;22.02909175;Media;O₃
+Las Ferias;2020;5;23.60718755;Media;O₃
+MinAmbiente;2020;5;23.78457221;Media;O₃
+Puente Aranda;2020;5;12.7310812;Baja;O₃
+Móvil Fontibón;2020;5;23.22284878;Media;O₃
+San Cristóbal;2020;5;26.50418733;Media;O₃
+Suba;2020;5;25.18450924;Media;O₃
+Tunal;2020;5;20.52574521;Media;O₃
+Usaquén;2020;5;24.03828927;Media;O₃
+Carvajal - Sevillana;2020;6;12.1045429;Baja;O₃
+Centro de Alto Rendimiento;2020;6;23.45378674;Media;O₃
+Kennedy;2020;6;18.74995153;Baja;O₃
+Las Ferias;2020;6;19.63238565;Media;O₃
+MinAmbiente;2020;6;21.65859293;Media;O₃
+Puente Aranda;2020;6;11.27948531;Baja;O₃
+Móvil Fontibón;2020;6;19.43259328;Baja;O₃
+San Cristóbal;2020;6;20.44249902;Media;O₃
+Suba;2020;6;21.08957647;Media;O₃
+Tunal;2020;6;18.96718322;Baja;O₃
+Usaquén;2020;6;21.6320003;Media;O₃
+Carvajal - Sevillana;2020;7;12.14262097;Baja;O₃
+Centro de Alto Rendimiento;2020;7;23.5094405;Media;O₃
+Guaymaral;2020;7;19.18729224;Baja;O₃
+Kennedy;2020;7;26.29496266;Media;O₃
+Las Ferias;2020;7;20.57840244;Media;O₃
+MinAmbiente;2020;7;21.49049383;Media;O₃
+Puente Aranda;2020;7;12.06470054;Baja;O₃
+Móvil Fontibón;2020;7;22.28190577;Media;O₃
+San Cristóbal;2020;7;20.61167755;Media;O₃
+Suba;2020;7;21.89528281;Media;O₃
+Tunal;2020;7;18.7986268;Baja;O₃
+Usaquén;2020;7;22.12490521;Media;O₃
+Carvajal - Sevillana;2020;8;14.14237517;Baja;O₃
+Centro de Alto Rendimiento;2020;8;30.72521139;Alta;O₃
+Guaymaral;2020;8;22.98796761;Media;O₃
+Kennedy;2020;8;31.89920351;Alta;O₃
+Las Ferias;2020;8;22.36653486;Media;O₃
+MinAmbiente;2020;8;14.31308086;Baja;O₃
+Puente Aranda;2020;8;12.33175506;Baja;O₃
+Móvil Fontibón;2020;8;31.34450179;Alta;O₃
+San Cristóbal;2020;8;22.14249568;Media;O₃
+Suba;2020;8;26.14477835;Media;O₃
+Tunal;2020;8;20.04314776;Media;O₃
+Usaquén;2020;8;35.80320805;Alta;O₃
+Carvajal - Sevillana;2020;9;12.91563718;Baja;O₃
+Centro de Alto Rendimiento;2020;9;24.93941676;Media;O₃
+Guaymaral;2020;9;22.25018535;Media;O₃
+Kennedy;2020;9;37.0153405;Alta;O₃
+Las Ferias;2020;9;20.12396471;Media;O₃
+MinAmbiente;2020;9;16.86251313;Baja;O₃
+Puente Aranda;2020;9;15.24130993;Baja;O₃
+Móvil Fontibón;2020;9;32.34458106;Alta;O₃
+San Cristóbal;2020;9;24.05007577;Media;O₃
+Suba;2020;9;26.43291392;Media;O₃
+Tunal;2020;9;24.75233806;Media;O₃
+Usaquén;2020;9;36.89613614;Alta;O₃
+Usme;2020;10;33.92426611;Alta;O₃
+Bosa;2020;10;27.08844318;Alta;O₃
+Carvajal - Sevillana;2020;10;16.44737288;Baja;O₃
+Centro de Alto Rendimiento;2020;10;30.20140243;Alta;O₃
+El Jazmín;2020;10;33.51320698;Alta;O₃
+Guaymaral;2020;10;27.88320086;Alta;O₃
+Kennedy;2020;10;39.11632178;Alta;O₃
+Las Ferias;2020;10;26.61451632;Alta;O₃
+MinAmbiente;2020;10;36.33194412;Alta;O₃
+Puente Aranda;2020;10;21.13220253;Media;O₃
+Móvil Fontibón;2020;10;35.66604485;Alta;O₃
+San Cristóbal;2020;10;30.47676384;Alta;O₃
+Suba;2020;10;30.0785272;Alta;O₃
+Tunal;2020;10;33.02444958;Alta;O₃
+Usaquén;2020;10;43.3407172;Alta;O₃
+Usme;2020;11;19.93309822;Media;O₃
+Bosa;2020;11;23.57962133;Media;O₃
+Carvajal - Sevillana;2020;11;15.61657534;Baja;O₃
+Centro de Alto Rendimiento;2020;11;18.68777598;Baja;O₃
+El Jazmín;2020;11;15.4966758;Baja;O₃
+Guaymaral;2020;11;21.40638042;Media;O₃
+Kennedy;2020;11;34.02888403;Alta;O₃
+Las Ferias;2020;11;20.39192095;Media;O₃
+MinAmbiente;2020;11;20.15887544;Media;O₃
+Puente Aranda;2020;11;14.72021371;Baja;O₃
+Móvil Fontibón;2020;11;35.09329387;Alta;O₃
+San Cristóbal;2020;11;16.12681678;Baja;O₃
+Suba;2020;11;24.39493175;Media;O₃
+Tunal;2020;11;19.14459231;Baja;O₃
+Usaquén;2020;11;24.84683441;Media;O₃
+Usme;2020;12;22.58073713;Media;O₃
+Bosa;2020;12;29.54185793;Alta;O₃
+Carvajal - Sevillana;2020;12;14.7736;Baja;O₃
+Centro de Alto Rendimiento;2020;12;23.23545753;Media;O₃
+Ciudad Bolívar;2020;12;27.03750291;Alta;O₃
+El Jazmín;2020;12;28.69499834;Alta;O₃
+Guaymaral;2020;12;21.29604603;Media;O₃
+Kennedy;2020;12;41.34968315;Alta;O₃
+Las Ferias;2020;12;22.75946803;Media;O₃
+MinAmbiente;2020;12;30.24009141;Alta;O₃
+Puente Aranda;2020;12;15.12468049;Baja;O₃
+Móvil Fontibón;2020;12;35.98244453;Alta;O₃
+San Cristóbal;2020;12;23.48277447;Media;O₃
+Suba;2020;12;26.46326613;Media;O₃
+Tunal;2020;12;24.20523451;Media;O₃
+Usaquén;2020;12;30.86127767;Alta;O₃
+Usme;2021;1;27.29947967;Alta;O₃
+Bosa;2021;1;32.27258788;Alta;O₃
+Carvajal - Sevillana;2021;1;18.15781329;Baja;O₃
+Centro de Alto Rendimiento;2021;1;27.14026927;Alta;O₃
+Ciudad Bolívar;2021;1;22.79444551;Media;O₃
+El Jazmín;2021;1;29.38498442;Alta;O₃
+Guaymaral;2021;1;23.9117035;Media;O₃
+Kennedy;2021;1;41.30104717;Alta;O₃
+Las Ferias;2021;1;26.033015;Media;O₃
+MinAmbiente;2021;1;40.19711741;Alta;O₃
+Puente Aranda;2021;1;16.30132612;Baja;O₃
+Móvil Fontibón;2021;1;33.56777445;Alta;O₃
+San Cristóbal;2021;1;30.49466964;Alta;O₃
+Suba;2021;1;27.29647364;Alta;O₃
+Tunal;2021;1;28.64890688;Alta;O₃
+Usaquén;2021;1;31.10276495;Alta;O₃
+Usme;2021;2;24.95194684;Media;O₃
+Bosa;2021;2;27.76716812;Alta;O₃
+Carvajal - Sevillana;2021;2;16.37296126;Baja;O₃
+Centro de Alto Rendimiento;2021;2;25.09108019;Media;O₃
+Ciudad Bolívar;2021;2;13.34870226;Baja;O₃
+El Jazmín;2021;2;23.34900184;Media;O₃
+Guaymaral;2021;2;24.74995603;Media;O₃
+Kennedy;2021;2;42.00044606;Alta;O₃
+Las Ferias;2021;2;27.01246195;Alta;O₃
+MinAmbiente;2021;2;26.67365836;Alta;O₃
+Puente Aranda;2021;2;15.58509076;Baja;O₃
+Móvil Fontibón;2021;2;34.80250452;Alta;O₃
+San Cristóbal;2021;2;27.66244299;Alta;O₃
+Suba;2021;2;26.35816988;Media;O₃
+Tunal;2021;2;27.08788122;Alta;O₃
+Usaquén;2021;2;30.21214466;Alta;O₃
+Usme;2021;3;24.28643864;Media;O₃
+Bosa;2021;3;26.09991707;Media;O₃
+Centro de Alto Rendimiento;2021;3;24.35595387;Media;O₃
+El Jazmín;2021;3;23.3680686;Media;O₃
+Guaymaral;2021;3;24.80184497;Media;O₃
+Kennedy;2021;3;37.98562438;Alta;O₃
+Las Ferias;2021;3;27.67859511;Alta;O₃
+MinAmbiente;2021;3;26.46948214;Media;O₃
+Puente Aranda;2021;3;14.37244229;Baja;O₃
+Móvil Fontibón;2021;3;30.15555421;Alta;O₃
+San Cristóbal;2021;3;25.58113478;Media;O₃
+Suba;2021;3;27.91923338;Alta;O₃
+Tunal;2021;3;26.60726874;Media;O₃
+Usaquén;2021;3;29.77200247;Alta;O₃
+Usme;2021;4;21.0817038;Media;O₃
+Bosa;2021;4;18.71029442;Baja;O₃
+Carvajal - Sevillana;2021;4;17.18664146;Baja;O₃
+Centro de Alto Rendimiento;2021;4;24.33847183;Media;O₃
+Ciudad Bolívar;2021;4;28.90825982;Alta;O₃
+El Jazmín;2021;4;25.36065637;Media;O₃
+Guaymaral;2021;4;25.0895641;Media;O₃
+Kennedy;2021;4;29.667075;Alta;O₃
+Las Ferias;2021;4;29.08191222;Alta;O₃
+MinAmbiente;2021;4;26.15144557;Media;O₃
+Puente Aranda;2021;4;14.4087839;Baja;O₃
+Móvil Fontibón;2021;4;26.96097789;Alta;O₃
+San Cristóbal;2021;4;27.01630279;Alta;O₃
+Suba;2021;4;26.5544095;Media;O₃
+Tunal;2021;4;26.76423913;Alta;O₃
+Usaquén;2021;4;36.81992521;Alta;O₃
+Usme;2021;5;21.37714412;Media;O₃
+Bosa;2021;5;13.38014878;Baja;O₃
+Carvajal - Sevillana;2021;5;11.79798324;Baja;O₃
+Centro de Alto Rendimiento;2021;5;19.54386269;Baja;O₃
+Ciudad Bolívar;2021;5;18.41001114;Baja;O₃
+El Jazmín;2021;5;25.43935089;Media;O₃
+Guaymaral;2021;5;18.56899031;Baja;O₃
+Kennedy;2021;5;26.11981693;Media;O₃
+Las Ferias;2021;5;18.96182364;Baja;O₃
+MinAmbiente;2021;5;20.37787582;Media;O₃
+Puente Aranda;2021;5;10.27073633;Baja;O₃
+Móvil Fontibón;2021;5;26.3877085;Media;O₃
+San Cristóbal;2021;5;18.50590216;Baja;O₃
+Suba;2021;5;18.35122225;Baja;O₃
+Tunal;2021;5;18.67223171;Baja;O₃
+Usaquén;2021;5;26.11204596;Media;O₃
+Usme;2021;6;39.5343;Alta;O₃
+Bosa;2021;6;12.5913751;Baja;O₃
+Carvajal - Sevillana;2021;6;10.25291856;Baja;O₃
+Centro de Alto Rendimiento;2021;6;17.24297215;Baja;O₃
+Ciudad Bolívar;2021;6;17.21599888;Baja;O₃
+Colina;2021;6;10.5118559;Baja;O₃
+El Jazmín;2021;6;20.77184831;Media;O₃
+Guaymaral;2021;6;15.7121872;Baja;O₃
+Kennedy;2021;6;25.55477078;Media;O₃
+Las Ferias;2021;6;18.42060419;Baja;O₃
+MinAmbiente;2021;6;19.88535021;Media;O₃
+Puente Aranda;2021;6;8.742594951;Baja;O₃
+Móvil Fontibón;2021;6;24.1558919;Media;O₃
+San Cristóbal;2021;6;18.28062629;Baja;O₃
+Suba;2021;6;17.00819089;Baja;O₃
+Tunal;2021;6;17.74783315;Baja;O₃
+Usaquén;2021;6;25.53635443;Media;O₃
+Usme;2021;7;19.57674331;Media;O₃
+Bosa;2021;7;15.29533614;Baja;O₃
+Carvajal - Sevillana;2021;7;11.0378582;Baja;O₃
+Centro de Alto Rendimiento;2021;7;22.03721608;Media;O₃
+Ciudad Bolívar;2021;7;16.95912115;Baja;O₃
+Colina;2021;7;13.66002295;Baja;O₃
+El Jazmín;2021;7;26.50522623;Media;O₃
+Guaymaral;2021;7;18.14743079;Baja;O₃
+Kennedy;2021;7;20.39062148;Media;O₃
+Las Ferias;2021;7;24.50067994;Media;O₃
+MinAmbiente;2021;7;23.13059756;Media;O₃
+Móvil Fontibón;2021;7;15.13336765;Baja;O₃
+Puente Aranda;2021;7;11.48438256;Baja;O₃
+Móvil Fontibón;2021;7;22.2237375;Media;O₃
+San Cristóbal;2021;7;21.89225122;Media;O₃
+Suba;2021;7;17.37546131;Baja;O₃
+Tunal;2021;7;20.61418765;Media;O₃
+Usaquén;2021;7;31.32223406;Alta;O₃
+Usme;2021;8;20.64550456;Media;O₃
+Bolivia;2021;8;8.932513324;Baja;O₃
+Bosa;2021;8;25.57199863;Media;O₃
+Carvajal - Sevillana;2021;8;12.96460413;Baja;O₃
+Centro de Alto Rendimiento;2021;8;24.28001658;Media;O₃
+Ciudad Bolívar;2021;8;17.2137124;Baja;O₃
+Colina;2021;8;15.24811721;Baja;O₃
+El Jazmín;2021;8;27.56996011;Alta;O₃
+Guaymaral;2021;8;23.00198752;Media;O₃
+Kennedy;2021;8;25.97025579;Media;O₃
+Las Ferias;2021;8;18.48957793;Baja;O₃
+MinAmbiente;2021;8;26.12182776;Media;O₃
+Móvil Fontibón;2021;8;18.82532327;Baja;O₃
+Puente Aranda;2021;8;17.38898665;Baja;O₃
+Móvil Fontibón;2021;8;30.8034;Alta;O₃
+San Cristóbal;2021;8;24.29679574;Media;O₃
+Suba;2021;8;24.82394983;Media;O₃
+Tunal;2021;8;25.06326404;Media;O₃
+Usaquén;2021;8;36.77329426;Alta;O₃
+Usme;2021;9;23.44643006;Media;O₃
+Bolivia;2021;9;6.532306834;Baja;O₃
+Carvajal - Sevillana;2021;9;15.33554393;Baja;O₃
+Centro de Alto Rendimiento;2021;9;28.69569565;Alta;O₃
+Ciudad Bolívar;2021;9;18.48849356;Baja;O₃
+Colina;2021;9;17.18200987;Baja;O₃
+El Jazmín;2021;9;31.00872152;Alta;O₃
+Guaymaral;2021;9;25.95181408;Media;O₃
+Kennedy;2021;9;28.70911831;Alta;O₃
+Las Ferias;2021;9;27.83468258;Alta;O₃
+MinAmbiente;2021;9;32.84225634;Alta;O₃
+Móvil Fontibón;2021;9;12.51802778;Baja;O₃
+Puente Aranda;2021;9;18.33582841;Baja;O₃
+Móvil Fontibón;2021;9;32.42264069;Alta;O₃
+San Cristóbal;2021;9;29.77966613;Alta;O₃
+Suba;2021;9;28.00116341;Alta;O₃
+Tunal;2021;9;32.06351966;Alta;O₃
+Usaquén;2021;9;44.51367697;Alta;O₃
+Usme;2021;10;14.55166301;Baja;O₃
+Bolivia;2021;10;8.072262248;Baja;O₃
+Carvajal - Sevillana;2021;10;13.89563526;Baja;O₃
+Centro de Alto Rendimiento;2021;10;24.99973913;Media;O₃
+Ciudad Bolívar;2021;10;23.32117647;Media;O₃
+Colina;2021;10;13.21321483;Baja;O₃
+El Jazmín;2021;10;24.07727149;Media;O₃
+Guaymaral;2021;10;24.76822088;Media;O₃
+Kennedy;2021;10;28.04274145;Alta;O₃
+Las Ferias;2021;10;24.72535859;Media;O₃
+MinAmbiente;2021;10;26.09617984;Media;O₃
+Móvil Fontibón;2021;10;16.18620055;Baja;O₃
+Puente Aranda;2021;10;15.39979754;Baja;O₃
+Móvil Fontibón;2021;10;32.1186087;Alta;O₃
+San Cristóbal;2021;10;24.13725337;Media;O₃
+Suba;2021;10;26.24376766;Media;O₃
+Tunal;2021;10;31.12457163;Alta;O₃
+Usaquén;2021;10;35.91998212;Alta;O₃
+Usme;2021;11;11.6198986;Baja;O₃
+Bolivia;2021;11;10.16113844;Baja;O₃
+Carvajal - Sevillana;2021;11;15.4824415;Baja;O₃
+Centro de Alto Rendimiento;2021;11;25.89496179;Media;O₃
+Ciudad Bolívar;2021;11;28.56830758;Alta;O₃
+Colina;2021;11;14.35147112;Baja;O₃
+El Jazmín;2021;11;25.26623504;Media;O₃
+Guaymaral;2021;11;24.44610587;Media;O₃
+Kennedy;2021;11;25.65397619;Media;O₃
+Las Ferias;2021;11;24.5608014;Media;O₃
+MinAmbiente;2021;11;25.07406583;Media;O₃
+Móvil Fontibón;2021;11;10.91300704;Baja;O₃
+Puente Aranda;2021;11;17.36543198;Baja;O₃
+Móvil Fontibón;2021;11;31.36709078;Alta;O₃
+San Cristóbal;2021;11;23.1943764;Media;O₃
+Suba;2021;11;26.35132803;Media;O₃
+Tunal;2021;11;30.75486498;Alta;O₃
+Usaquén;2021;11;31.63071108;Alta;O₃
+Usme;2021;12;22.86098807;Media;O₃
+Bolivia;2021;12;13.16761995;Baja;O₃
+Carvajal - Sevillana;2021;12;12.19170929;Baja;O₃
+Centro de Alto Rendimiento;2021;12;23.88049931;Media;O₃
+Ciudad Bolívar;2021;12;28.03569304;Alta;O₃
+Colina;2021;12;12.56161277;Baja;O₃
+El Jazmín;2021;12;24.52891223;Media;O₃
+Guaymaral;2021;12;26.92856634;Alta;O₃
+Kennedy;2021;12;23.80930842;Media;O₃
+Las Ferias;2021;12;22.99400135;Media;O₃
+MinAmbiente;2021;12;25.51400136;Media;O₃
+Móvil Fontibón;2021;12;21.9754322;Media;O₃
+Puente Aranda;2021;12;17.84936572;Baja;O₃
+Móvil Fontibón;2021;12;30.52743089;Alta;O₃
+San Cristóbal;2021;12;23.18183649;Media;O₃
+Suba;2021;12;25.27376099;Media;O₃
+Tunal;2021;12;23.85522825;Media;O₃
+Usaquén;2021;12;32.60277628;Alta;O₃
+Usme;2022;1;30.66430737;Alta;O₃
+Bolivia;2022;1;19.29766891;Baja;O₃
+Carvajal - Sevillana;2022;1;15.03051413;Baja;O₃
+Centro de Alto Rendimiento;2022;1;27.52773181;Alta;O₃
+Ciudad Bolívar;2022;1;36.02434057;Alta;O₃
+Colina;2022;1;15.8385027;Baja;O₃
+El Jazmín;2022;1;28.11341986;Alta;O₃
+Guaymaral;2022;1;33.04474563;Alta;O₃
+Kennedy;2022;1;27.34546311;Alta;O₃
+Las Ferias;2022;1;29.71586062;Alta;O₃
+MinAmbiente;2022;1;33.41458356;Alta;O₃
+Móvil Fontibón;2022;1;25.67523894;Media;O₃
+Puente Aranda;2022;1;23.49567984;Media;O₃
+Móvil Fontibón;2022;1;35.49445528;Alta;O₃
+San Cristóbal;2022;1;32.35087027;Alta;O₃
+Suba;2022;1;30.35717945;Alta;O₃
+Tunal;2022;1;31.79560164;Alta;O₃
+Usaquén;2022;1;44.86559758;Alta;O₃
+Usme;2022;2;31.94057686;Alta;O₃
+Bolivia;2022;2;18.3091711;Baja;O₃
+Carvajal - Sevillana;2022;2;14.88008194;Baja;O₃
+Centro de Alto Rendimiento;2022;2;30.61253695;Alta;O₃
+Ciudad Bolívar;2022;2;35.4762386;Alta;O₃
+Colina;2022;2;16.00306175;Baja;O₃
+El Jazmín;2022;2;23.33837915;Media;O₃
+Guaymaral;2022;2;35.62338965;Alta;O₃
+Kennedy;2022;2;29.89859125;Alta;O₃
+Las Ferias;2022;2;31.24700472;Alta;O₃
+MinAmbiente;2022;2;29.81432831;Alta;O₃
+Móvil Fontibón;2022;2;29.70196246;Alta;O₃
+Puente Aranda;2022;2;25.32867481;Media;O₃
+Móvil Fontibón;2022;2;32.83546725;Alta;O₃
+San Cristóbal;2022;2;29.56891904;Alta;O₃
+Suba;2022;2;29.94790405;Alta;O₃
+Tunal;2022;2;31.98812991;Alta;O₃
+Usaquén;2022;2;47.67516393;Alta;O₃
+Usme;2022;3;26.0831771;Media;O₃
+Bolivia;2022;3;14.84130014;Baja;O₃
+Carvajal - Sevillana;2022;3;11.43661066;Baja;O₃
+Centro de Alto Rendimiento;2022;3;24.59626803;Media;O₃
+Ciudad Bolívar;2022;3;31.26193869;Alta;O₃
+Colina;2022;3;13.40054668;Baja;O₃
+El Jazmín;2022;3;14.06576923;Baja;O₃
+Guaymaral;2022;3;28.75706044;Alta;O₃
+Kennedy;2022;3;22.82425207;Media;O₃
+Las Ferias;2022;3;25.65756854;Media;O₃
+MinAmbiente;2022;3;26.90987158;Alta;O₃
+Móvil Fontibón;2022;3;20.30510218;Media;O₃
+Puente Aranda;2022;3;18.83186676;Baja;O₃
+Móvil Fontibón;2022;3;27.74855556;Alta;O₃
+San Cristóbal;2022;3;27.20317751;Alta;O₃
+Suba;2022;3;21.67925783;Media;O₃
+Tunal;2022;3;24.61338633;Media;O₃
+Usaquén;2022;3;39.68472578;Alta;O₃
+Usme;2022;4;28.71285149;Alta;O₃
+Bolivia;2022;4;12.62640735;Baja;O₃
+Centro de Alto Rendimiento;2022;4;21.93384972;Media;O₃
+Ciudad Bolívar;2022;4;27.99804795;Alta;O₃
+Colina;2022;4;9.782674614;Baja;O₃
+El Jazmín;2022;4;10.97767564;Baja;O₃
+Guaymaral;2022;4;23.97222458;Media;O₃
+Kennedy;2022;4;14.09656892;Baja;O₃
+Las Ferias;2022;4;23.25258857;Media;O₃
+MinAmbiente;2022;4;23.9278608;Media;O₃
+Móvil Fontibón;2022;4;13.09288732;Baja;O₃
+Puente Aranda;2022;4;15.3644958;Baja;O₃
+Móvil Fontibón;2022;4;30.41331089;Alta;O₃
+San Cristóbal;2022;4;24.93536657;Media;O₃
+Suba;2022;4;17.28897923;Baja;O₃
+Tunal;2022;4;24.39532353;Media;O₃
+Usaquén;2022;4;36.62982768;Alta;O₃
+Bolivia;2022;5;7.200980226;Baja;O₃
+Carvajal - Sevillana;2022;5;7.946751204;Baja;O₃
+Centro de Alto Rendimiento;2022;5;14.87036992;Baja;O₃
+Ciudad Bolívar;2022;5;18.06351096;Baja;O₃
+Colina;2022;5;6.093256458;Baja;O₃
+El Jazmín;2022;5;18.45005016;Baja;O₃
+Guaymaral;2022;5;14.43096286;Baja;O₃
+Kennedy;2022;5;9.429933333;Baja;O₃
+Las Ferias;2022;5;13.67286943;Baja;O₃
+MinAmbiente;2022;5;15.81844444;Baja;O₃
+Puente Aranda;2022;5;9.775956164;Baja;O₃
+Móvil Fontibón;2022;5;22.69405947;Media;O₃
+San Cristóbal;2022;5;15.03353324;Baja;O₃
+Suba;2022;5;12.41224157;Baja;O₃
+Tunal;2022;5;15.9928;Baja;O₃
+Usaquén;2022;5;25.17358912;Media;O₃
+Usme;2022;6;15.39080441;Baja;O₃
+Bolivia;2022;6;5.729755319;Baja;O₃
+Carvajal - Sevillana;2022;6;9.193120448;Baja;O₃
+Centro de Alto Rendimiento;2022;6;14.06962272;Baja;O₃
+Ciudad Bolívar;2022;6;18.03469144;Baja;O₃
+Colina;2022;6;6.843034965;Baja;O₃
+El Jazmín;2022;6;5.764201835;Baja;O₃
+Guaymaral;2022;6;16.25344223;Baja;O₃
+Las Ferias;2022;6;14.0018;Baja;O₃
+MinAmbiente;2022;6;16.62560597;Baja;O₃
+Móvil Fontibón;2022;6;12.24100416;Baja;O₃
+Puente Aranda;2022;6;11.2903432;Baja;O₃
+Móvil Fontibón;2022;6;23.96608415;Media;O₃
+San Cristóbal;2022;6;12.9120547;Baja;O₃
+Suba;2022;6;14.72023967;Baja;O₃
+Tunal;2022;6;16.85853857;Baja;O₃
+Usaquén;2022;6;23.39940709;Media;O₃
+Usme;2022;7;20.96275109;Media;O₃
+Bolivia;2022;7;7.818046512;Baja;O₃
+Carvajal - Sevillana;2022;7;7.798388889;Baja;O₃
+Centro de Alto Rendimiento;2022;7;13.46575441;Baja;O₃
+Ciudad Bolívar;2022;7;25.83768529;Media;O₃
+Colina;2022;7;5.523086158;Baja;O₃
+El Jazmín;2022;7;19.9754454;Media;O₃
+Guaymaral;2022;7;18.44179178;Baja;O₃
+Kennedy;2022;7;23.93463774;Media;O₃
+Las Ferias;2022;7;19.77548854;Media;O₃
+MinAmbiente;2022;7;22.06173088;Media;O₃
+Móvil Fontibón;2022;7;13.27383995;Baja;O₃
+Puente Aranda;2022;7;12.27596608;Baja;O₃
+Móvil Fontibón;2022;7;26.20446304;Media;O₃
+San Cristóbal;2022;7;17.33628163;Baja;O₃
+Suba;2022;7;12.69587568;Baja;O₃
+Tunal;2022;7;22.92664795;Media;O₃
+Usaquén;2022;7;32.03655602;Alta;O₃
+Usme;2022;8;31.68465457;Alta;O₃
+Bolivia;2022;8;7.622173601;Baja;O₃
+Carvajal - Sevillana;2022;8;10.36941176;Baja;O₃
+Centro de Alto Rendimiento;2022;8;13.47431601;Baja;O₃
+Ciudad Bolívar;2022;8;31.96021566;Alta;O₃
+Colina;2022;8;8.386408072;Baja;O₃
+El Jazmín;2022;8;26.3697034;Media;O₃
+Guaymaral;2022;8;24.91928668;Media;O₃
+Kennedy;2022;8;20.32902198;Media;O₃
+Las Ferias;2022;8;23.89224761;Media;O₃
+MinAmbiente;2022;8;26.85135849;Alta;O₃
+Móvil Fontibón;2022;8;17.86148281;Baja;O₃
+Puente Aranda;2022;8;17.37059756;Baja;O₃
+Móvil Fontibón;2022;8;36.65600754;Alta;O₃
+San Cristóbal;2022;8;22.10109079;Media;O₃
+Suba;2022;8;13.82034488;Baja;O₃
+Tunal;2022;8;29.60020816;Alta;O₃
+Usaquén;2022;8;34.005;Alta;O₃
+Usme;2022;9;30.16300746;Alta;O₃
+Bolivia;2022;9;9.903771186;Baja;O₃
+Centro de Alto Rendimiento;2022;9;11.66738952;Baja;O₃
+Ciudad Bolívar;2022;9;34.54591181;Alta;O₃
+Colina;2022;9;9.010783942;Baja;O₃
+El Jazmín;2022;9;28.13378653;Alta;O₃
+Guaymaral;2022;9;27.75321408;Alta;O₃
+Kennedy;2022;9;36.77434328;Alta;O₃
+Las Ferias;2022;9;27.20431285;Alta;O₃
+MinAmbiente;2022;9;22.60622857;Media;O₃
+Móvil Fontibón;2022;9;21.74104644;Media;O₃
+Puente Aranda;2022;9;18.3282602;Baja;O₃
+Móvil Fontibón;2022;9;44.09812105;Alta;O₃
+San Cristóbal;2022;9;22.7181757;Media;O₃
+Suba;2022;9;13.32929911;Baja;O₃
+Tunal;2022;9;32.14644323;Alta;O₃
+Usaquén;2022;9;29.47703252;Alta;O₃
+Usme;2022;10;28.21766276;Alta;O₃
+Bolivia;2022;10;8.514651163;Baja;O₃
+Ciudad Bolívar;2022;10;28.95332173;Alta;O₃
+Colina;2022;10;9.948185127;Baja;O₃
+El Jazmín;2022;10;24.10724336;Media;O₃
+Guaymaral;2022;10;24.90812678;Media;O₃
+Kennedy;2022;10;30.54178261;Alta;O₃
+Las Ferias;2022;10;24.6971475;Media;O₃
+MinAmbiente;2022;10;20.63766437;Media;O₃
+Móvil Fontibón;2022;10;21.23847652;Media;O₃
+Puente Aranda;2022;10;16.29421175;Baja;O₃
+Móvil Fontibón;2022;10;39.26064499;Alta;O₃
+San Cristóbal;2022;10;17.72089959;Baja;O₃
+Suba;2022;10;15.18358108;Baja;O₃
+Tunal;2022;10;28.03584532;Alta;O₃
+Usaquén;2022;10;29.02533391;Alta;O₃
+Usme;2022;11;19.22139437;Baja;O₃
+Bolivia;2022;11;9.708195988;Baja;O₃
+Ciudad Bolívar;2022;11;23.24478222;Media;O₃
+Colina;2022;11;6.159880113;Baja;O₃
+El Jazmín;2022;11;17.76313607;Baja;O₃
+Guaymaral;2022;11;20.40522871;Media;O₃
+Kennedy;2022;11;30.08639888;Alta;O₃
+Las Ferias;2022;11;18.36643803;Baja;O₃
+MinAmbiente;2022;11;18.1766615;Baja;O₃
+Móvil Fontibón;2022;11;19.14418865;Baja;O₃
+Puente Aranda;2022;11;12.84458906;Baja;O₃
+Móvil Fontibón;2022;11;35.88933007;Alta;O₃
+San Cristóbal;2022;11;12.57096053;Baja;O₃
+Suba;2022;11;30.78061644;Alta;O₃
+Tunal;2022;11;22.39269986;Media;O₃
+Usaquén;2022;11;23.63852883;Media;O₃
+Usme;2022;12;26.09133046;Media;O₃
+Bolivia;2022;12;13.44074317;Baja;O₃
+Centro de Alto Rendimiento;2022;12;37.53485328;Alta;O₃
+Ciudad Bolívar;2022;12;30.8698541;Alta;O₃
+Colina;2022;12;7.649183311;Baja;O₃
+El Jazmín;2022;12;25.26591076;Media;O₃
+Guaymaral;2022;12;26.03342734;Media;O₃
+Kennedy;2022;12;36.70564141;Alta;O₃
+Las Ferias;2022;12;26.04036401;Media;O₃
+Móvil Fontibón;2022;12;26.17363025;Media;O₃
+Puente Aranda;2022;12;17.29856428;Baja;O₃
+Móvil Fontibón;2022;12;47.65838043;Alta;O₃
+San Cristóbal;2022;12;16.3152899;Baja;O₃
+Suba;2022;12;25.51918478;Media;O₃
+Tunal;2022;12;29.74004911;Alta;O₃
+Usaquén;2022;12;34.24927939;Alta;O₃
+Usme;2023;1;24.401725;Media;O₃
+Bolivia;2023;1;13.12162118;Baja;O₃
+Centro de Alto Rendimiento;2023;1;32.12410825;Alta;O₃
+Ciudad Bolívar;2023;1;29.01206122;Alta;O₃
+Colina;2023;1;10.82016529;Baja;O₃
+El Jazmín;2023;1;26.49179494;Media;O₃
+Guaymaral;2023;1;25.65758162;Media;O₃
+Kennedy;2023;1;34.17647805;Alta;O₃
+Las Ferias;2023;1;27.83009337;Alta;O₃
+Móvil Fontibón;2023;1;26.35696044;Media;O₃
+Puente Aranda;2023;1;16.28207263;Baja;O₃
+Móvil Fontibón;2023;1;38.42263673;Alta;O₃
+San Cristóbal;2023;1;12.89033991;Baja;O₃
+Suba;2023;1;25.23674154;Media;O₃
+Tunal;2023;1;29.70957259;Alta;O₃
+Usaquén;2023;1;40.27736536;Alta;O₃
+Usme;2023;2;31.36963289;Alta;O₃
+Bolivia;2023;2;16.31739385;Baja;O₃
+Centro de Alto Rendimiento;2023;2;27.10040701;Alta;O₃
+Ciudad Bolívar;2023;2;30.68525227;Alta;O₃
+Colina;2023;2;11.13981835;Baja;O₃
+El Jazmín;2023;2;28.95321485;Alta;O₃
+Guaymaral;2023;2;27.06634464;Alta;O₃
+Kennedy;2023;2;36.30180245;Alta;O₃
+Las Ferias;2023;2;31.36498338;Alta;O₃
+Móvil Fontibón;2023;2;27.65643994;Alta;O₃
+Puente Aranda;2023;2;16.47058436;Baja;O₃
+Móvil Fontibón;2023;2;48.20896084;Alta;O₃
+San Cristóbal;2023;2;18.1870985;Baja;O₃
+Suba;2023;2;24.18026466;Media;O₃
+Tunal;2023;2;32.5460045;Alta;O₃
+Usaquén;2023;2;51.53308497;Alta;O₃
+Usme;2023;3;30.9396573;Alta;O₃
+Bolivia;2023;3;16.08928474;Baja;O₃
+Centro de Alto Rendimiento;2023;3;26.03645507;Media;O₃
+Ciudad Bolívar;2023;3;30.74718356;Alta;O₃
+El Jazmín;2023;3;31.22383311;Alta;O₃
+Guaymaral;2023;3;27.8061305;Alta;O₃
+Kennedy;2023;3;38.9773;Alta;O₃
+Las Ferias;2023;3;30.06241304;Alta;O₃
+Móvil Fontibón;2023;3;25.97160027;Media;O₃
+Puente Aranda;2023;3;15.47504743;Baja;O₃
+Móvil Fontibón;2023;3;59.00759892;Alta;O₃
+San Cristóbal;2023;3;15.00501874;Baja;O₃
+Suba;2023;3;24.01801764;Media;O₃
+Tunal;2023;3;30.70428434;Alta;O₃
+Usaquén;2023;3;39.34378537;Alta;O₃
+Usme;2023;4;22.88380076;Media;O₃
+Bolivia;2023;4;12.31776096;Baja;O₃
+Centro de Alto Rendimiento;2023;4;21.35846799;Media;O₃
+Ciudad Bolívar;2023;4;20.03682813;Media;O₃
+Colina;2023;4;10.57467615;Baja;O₃
+El Jazmín;2023;4;24.4652952;Media;O₃
+Guaymaral;2023;4;21.36836747;Media;O₃
+Kennedy;2023;4;31.18292997;Alta;O₃
+Las Ferias;2023;4;25.19611921;Media;O₃
+Móvil Fontibón;2023;4;21.15522869;Media;O₃
+Puente Aranda;2023;4;10.40009664;Baja;O₃
+Móvil Fontibón;2023;4;43.30568952;Alta;O₃
+San Cristóbal;2023;4;12.01891155;Baja;O₃
+Suba;2023;4;20.49522893;Media;O₃
+Tunal;2023;4;24.9476264;Media;O₃
+Usaquén;2023;4;35.57754558;Alta;O₃
+Usme;2023;5;17.7509658;Baja;O₃
+Bolivia;2023;5;11.44629752;Baja;O₃
+Centro de Alto Rendimiento;2023;5;16.64207824;Baja;O₃
+Ciudad Bolívar;2023;5;14.6142125;Baja;O₃
+Colina;2023;5;8.073926129;Baja;O₃
+El Jazmín;2023;5;17.37941691;Baja;O₃
+Guaymaral;2023;5;12.93688889;Baja;O₃
+Kennedy;2023;5;20.97201683;Media;O₃
+Las Ferias;2023;5;19.29742896;Baja;O₃
+Móvil Fontibón;2023;5;12.94218194;Baja;O₃
+Puente Aranda;2023;5;10.35684979;Baja;O₃
+Móvil Fontibón;2023;5;29.67934458;Alta;O₃
+San Cristóbal;2023;5;8.82535;Baja;O₃
+Suba;2023;5;13.19192255;Baja;O₃
+Tunal;2023;5;16.74508026;Baja;O₃
+Usaquén;2023;5;25.33858089;Media;O₃
+Usme;2023;6;17.9565811;Baja;O₃
+Centro de Alto Rendimiento;2023;6;15.67851133;Baja;O₃
+Ciudad Bolívar;2023;6;14.64445365;Baja;O₃
+Colina;2023;6;12.49334227;Baja;O₃
+El Jazmín;2023;6;18.94681481;Baja;O₃
+Guaymaral;2023;6;13.30672887;Baja;O₃
+Kennedy;2023;6;13.73600877;Baja;O₃
+Las Ferias;2023;6;20.37193301;Media;O₃
+Móvil Fontibón;2023;6;11.45692991;Baja;O₃
+Puente Aranda;2023;6;13.94669986;Baja;O₃
+Móvil Fontibón;2023;6;18.71859057;Baja;O₃
+San Cristóbal;2023;6;10.30495154;Baja;O₃
+Suba;2023;6;12.98901681;Baja;O₃
+Tunal;2023;6;17.75936469;Baja;O₃
+Usaquén;2023;6;23.91495364;Media;O₃
+Usme;2023;7;20.04303973;Media;O₃
+Bolivia;2023;7;13.37511547;Baja;O₃
+Centro de Alto Rendimiento;2023;7;22.39247238;Media;O₃
+Colina;2023;7;13.93667071;Baja;O₃
+El Jazmín;2023;7;22.99897083;Media;O₃
+Guaymaral;2023;7;14.32748485;Baja;O₃
+Kennedy;2023;7;15.0694898;Baja;O₃
+Las Ferias;2023;7;21.73917246;Media;O₃
+Móvil Fontibón;2023;7;12.4453297;Baja;O₃
+Puente Aranda;2023;7;13.09004749;Baja;O₃
+Móvil Fontibón;2023;7;15.79412069;Baja;O₃
+Suba;2023;7;13.96889388;Baja;O₃
+Tunal;2023;7;22.20308955;Media;O₃
+Usaquén;2023;7;30.11081;Alta;O₃
+Usme;2023;8;29.79532636;Alta;O₃
+Bolivia;2023;8;20.8931485;Media;O₃
+Centro de Alto Rendimiento;2023;8;30.31196327;Alta;O₃
+Ciudad Bolívar;2023;8;38.063;Alta;O₃
+Colina;2023;8;19.45828159;Baja;O₃
+El Jazmín;2023;8;34.45386441;Alta;O₃
+Guaymaral;2023;8;21.70927248;Media;O₃
+Kennedy;2023;8;21.18958503;Media;O₃
+Las Ferias;2023;8;31.50397724;Alta;O₃
+Móvil Fontibón;2023;8;18.71758057;Baja;O₃
+Puente Aranda;2023;8;21.89591565;Media;O₃
+Suba;2023;8;20.33451832;Media;O₃
+Tunal;2023;8;32.48427951;Alta;O₃
+Usaquén;2023;8;39.33178386;Alta;O₃
+Usme;2023;9;36.03234752;Alta;O₃
+Bolivia;2023;9;21.11858626;Media;O₃
+Centro de Alto Rendimiento;2023;9;32.93869339;Alta;O₃
+Ciudad Bolívar;2023;9;43.66668467;Alta;O₃
+Colina;2023;9;22.00381454;Media;O₃
+El Jazmín;2023;9;38.38309402;Alta;O₃
+Guaymaral;2023;9;23.11537355;Media;O₃
+Kennedy;2023;9;25.17074272;Media;O₃
+Las Ferias;2023;9;33.76489429;Alta;O₃
+Móvil Fontibón;2023;9;19.91361463;Media;O₃
+Puente Aranda;2023;9;24.6630632;Media;O₃
+Suba;2023;9;22.73197335;Media;O₃
+Tunal;2023;9;37.89989621;Alta;O₃
+Usaquén;2023;9;43.51145545;Alta;O₃
+Usme;2023;10;32.89428943;Alta;O₃
+Bolivia;2023;10;16.59370476;Baja;O₃
+Centro de Alto Rendimiento;2023;10;28.0792688;Alta;O₃
+Ciudad Bolívar;2023;10;37.81486401;Alta;O₃
+Colina;2023;10;21.63036566;Media;O₃
+El Jazmín;2023;10;31.93189712;Alta;O₃
+Guaymaral;2023;10;22.77704276;Media;O₃
+Kennedy;2023;10;29.42499074;Alta;O₃
+Las Ferias;2023;10;27.16361423;Alta;O₃
+Móvil Fontibón;2023;10;19.06587088;Baja;O₃
+Puente Aranda;2023;10;20.54005834;Media;O₃
+Móvil Fontibón;2023;10;33.06438509;Alta;O₃
+Suba;2023;10;22.75438399;Media;O₃
+Tunal;2023;10;26.30360833;Media;O₃
+Usaquén;2023;10;37.94503434;Alta;O₃
+Usme;2023;11;25.25943472;Media;O₃
+Bolivia;2023;11;11.83592556;Baja;O₃
+Centro de Alto Rendimiento;2023;11;24.2942654;Media;O₃
+Ciudad Bolívar;2023;11;31.14351153;Alta;O₃
+Colina;2023;11;22.77448584;Media;O₃
+El Jazmín;2023;11;26.78451869;Alta;O₃
+Guaymaral;2023;11;16.31892253;Baja;O₃
+Kennedy;2023;11;18.52691114;Baja;O₃
+Las Ferias;2023;11;22.40832457;Media;O₃
+Móvil Fontibón;2023;11;16.29112727;Baja;O₃
+Puente Aranda;2023;11;16.87266291;Baja;O₃
+Móvil Fontibón;2023;11;27.46362946;Alta;O₃
+Suba;2023;11;18.43391501;Baja;O₃
+Tunal;2023;11;20.70115134;Media;O₃
+Usaquén;2023;11;30.95504795;Alta;O₃
+Usme;2023;12;24.87502824;Media;O₃
+Bolivia;2023;12;13.05494802;Baja;O₃
+Centro de Alto Rendimiento;2023;12;25.04747554;Media;O₃
+Ciudad Bolívar;2023;12;28.96049928;Alta;O₃
+Colina;2023;12;15.59453498;Baja;O₃
+El Jazmín;2023;12;26.85163537;Alta;O₃
+Guaymaral;2023;12;15.6989153;Baja;O₃
+Kennedy;2023;12;21.11489295;Media;O₃
+Las Ferias;2023;12;22.24654398;Media;O₃
+MinAmbiente;2023;12;23.83404577;Media;O₃
+Móvil Fontibón;2023;12;19.82598284;Media;O₃
+Puente Aranda;2023;12;17.71292391;Baja;O₃
+Móvil Fontibón;2023;12;27.09490164;Alta;O₃
+Suba;2023;12;18.9744464;Baja;O₃
+Tunal;2023;12;26.17999237;Media;O₃
+Usaquén;2023;12;35.16999316;Alta;O₃
+Centro de Alto Rendimiento;2020;1;49.55745968;Media;PM₂.₅
+Carvajal - Sevillana;2020;1;87.65577957;Alta;PM₂.₅
+Fontibón;2020;1;65.25776882;Alta;PM₂.₅
+Guaymaral;2020;1;54.10760753;Media;PM₂.₅
+Kennedy;2020;1;74.95774194;Alta;PM₂.₅
+Las Ferias;2020;1;59.42556452;Media;PM₂.₅
+MinAmbiente;2020;1;50.10961022;Media;PM₂.₅
+Estación móvil 7ma;2020;1;79.26094213;Alta;PM₂.₅
+Puente Aranda;2020;1;52.62879567;Media;PM₂.₅
+San Cristóbal;2020;1;45.72277241;Baja;PM₂.₅
+Suba;2020;1;58.32290148;Media;PM₂.₅
+Tunal;2020;1;54.37191576;Media;PM₂.₅
+Usaquén;2020;1;54.46636641;Media;PM₂.₅
+Centro de Alto Rendimiento;2020;2;65.22376855;Alta;PM₂.₅
+Carvajal - Sevillana;2020;2;109.6842241;Alta;PM₂.₅
+Fontibón;2020;2;81.50872126;Alta;PM₂.₅
+Guaymaral;2020;2;67.67150862;Alta;PM₂.₅
+Kennedy;2020;2;86.02484195;Alta;PM₂.₅
+Las Ferias;2020;2;63.54822327;Alta;PM₂.₅
+MinAmbiente;2020;2;58.64927835;Media;PM₂.₅
+Estación móvil 7ma;2020;2;94.18018678;Alta;PM₂.₅
+Puente Aranda;2020;2;81.40113506;Alta;PM₂.₅
+San Cristóbal;2020;2;60.3975;Media;PM₂.₅
+Suba;2020;2;73.06485632;Alta;PM₂.₅
+Tunal;2020;2;68.96083333;Alta;PM₂.₅
+Usaquén;2020;2;71.82372126;Alta;PM₂.₅
+Centro de Alto Rendimiento;2020;3;95.62867435;Alta;PM₂.₅
+Carvajal - Sevillana;2020;3;119.3814785;Alta;PM₂.₅
+Fontibón;2020;3;106.2721505;Alta;PM₂.₅
+Guaymaral;2020;3;89.52646505;Alta;PM₂.₅
+Kennedy;2020;3;108.9385215;Alta;PM₂.₅
+Las Ferias;2020;3;99.59516129;Alta;PM₂.₅
+MinAmbiente;2020;3;87.06166667;Alta;PM₂.₅
+Estación móvil 7ma;2020;3;118.6946909;Alta;PM₂.₅
+Puente Aranda;2020;3;105.6424731;Alta;PM₂.₅
+San Cristóbal;2020;3;86.19283602;Alta;PM₂.₅
+Suba;2020;3;97.83107527;Alta;PM₂.₅
+Tunal;2020;3;94.29759085;Alta;PM₂.₅
+Usaquén;2020;3;97.28649526;Alta;PM₂.₅
+Centro de Alto Rendimiento;2020;4;49.40388889;Baja;PM₂.₅
+Carvajal - Sevillana;2020;4;65.69270833;Alta;PM₂.₅
+Fontibón;2020;4;63.70084722;Alta;PM₂.₅
+Guaymaral;2020;4;51.74259722;Media;PM₂.₅
+Kennedy;2020;4;63.00584615;Alta;PM₂.₅
+Las Ferias;2020;4;44.64205651;Baja;PM₂.₅
+MinAmbiente;2020;4;48.44958333;Baja;PM₂.₅
+Estación móvil 7ma;2020;4;63.52718056;Alta;PM₂.₅
+Puente Aranda;2020;4;62.94460362;Alta;PM₂.₅
+San Cristóbal;2020;4;47.61383008;Baja;PM₂.₅
+Suba;2020;4;55.86904895;Media;PM₂.₅
+Tunal;2020;4;49.61766328;Media;PM₂.₅
+Usaquén;2020;4;56.57152318;Media;PM₂.₅
+Centro de Alto Rendimiento;2020;5;26.15524205;Baja;PM₂.₅
+Carvajal - Sevillana;2020;5;63.97897849;Alta;PM₂.₅
+Fontibón;2020;5;47.87365591;Baja;PM₂.₅
+Guaymaral;2020;5;31.87748318;Baja;PM₂.₅
+Kennedy;2020;5;49.64445946;Media;PM₂.₅
+Las Ferias;2020;5;34.36112853;Baja;PM₂.₅
+MinAmbiente;2020;5;30.52424731;Baja;PM₂.₅
+Estación móvil 7ma;2020;5;51.54590054;Media;PM₂.₅
+Puente Aranda;2020;5;48.01615591;Baja;PM₂.₅
+San Cristóbal;2020;5;27.43393817;Baja;PM₂.₅
+Suba;2020;5;35.73975806;Baja;PM₂.₅
+Tunal;2020;5;31.65168478;Baja;PM₂.₅
+Usaquén;2020;5;33.5627027;Baja;PM₂.₅
+Centro de Alto Rendimiento;2020;6;31.29268945;Baja;PM₂.₅
+Carvajal - Sevillana;2020;6;71.72377419;Alta;PM₂.₅
+Fontibón;2020;6;51.705375;Media;PM₂.₅
+Guaymaral;2020;6;35.5828125;Baja;PM₂.₅
+Kennedy;2020;6;54.12288889;Media;PM₂.₅
+Las Ferias;2020;6;32.93960983;Baja;PM₂.₅
+MinAmbiente;2020;6;35.96134722;Baja;PM₂.₅
+Estación móvil 7ma;2020;6;53.52658333;Media;PM₂.₅
+Puente Aranda;2020;6;52.43885794;Media;PM₂.₅
+San Cristóbal;2020;6;28.15351955;Baja;PM₂.₅
+Suba;2020;6;38.2384432;Baja;PM₂.₅
+Tunal;2020;6;40.83521106;Baja;PM₂.₅
+Usaquén;2020;6;38.02333333;Baja;PM₂.₅
+Centro de Alto Rendimiento;2020;7;28.21765101;Baja;PM₂.₅
+Carvajal - Sevillana;2020;7;72.37805369;Alta;PM₂.₅
+Fontibón;2020;7;55.18019737;Media;PM₂.₅
+Guaymaral;2020;7;30.46884564;Baja;PM₂.₅
+Kennedy;2020;7;59.49931544;Media;PM₂.₅
+Las Ferias;2020;7;28.66381208;Baja;PM₂.₅
+MinAmbiente;2020;7;29.44218792;Baja;PM₂.₅
+Estación móvil 7ma;2020;7;50.42547651;Media;PM₂.₅
+Puente Aranda;2020;7;49.1918255;Baja;PM₂.₅
+San Cristóbal;2020;7;19.77971736;Baja;PM₂.₅
+Suba;2020;7;35.66033141;Baja;PM₂.₅
+Tunal;2020;7;33.47686525;Baja;PM₂.₅
+Usaquén;2020;7;29.94181278;Baja;PM₂.₅
+Centro de Alto Rendimiento;2020;8;34.44861559;Baja;PM₂.₅
+Carvajal - Sevillana;2020;8;78.70108871;Alta;PM₂.₅
+Fontibón;2020;8;51.75986357;Media;PM₂.₅
+Guaymaral;2020;8;37.62408602;Baja;PM₂.₅
+Kennedy;2020;8;58.47732527;Media;PM₂.₅
+Las Ferias;2020;8;35.47796221;Baja;PM₂.₅
+MinAmbiente;2020;8;32.96736054;Baja;PM₂.₅
+Estación móvil 7ma;2020;8;53.88033602;Media;PM₂.₅
+Puente Aranda;2020;8;52.36454545;Media;PM₂.₅
+San Cristóbal;2020;8;24.46679945;Baja;PM₂.₅
+Suba;2020;8;39.23419355;Baja;PM₂.₅
+Tunal;2020;8;36.03843662;Baja;PM₂.₅
+Usaquén;2020;8;36.29887346;Baja;PM₂.₅
+Centro de Alto Rendimiento;2020;9;41.64931944;Baja;PM₂.₅
+Carvajal - Sevillana;2020;9;84.67821963;Alta;PM₂.₅
+Fontibón;2020;9;61.45305556;Media;PM₂.₅
+Guaymaral;2020;9;44.86195833;Baja;PM₂.₅
+Kennedy;2020;9;65.24302778;Alta;PM₂.₅
+Las Ferias;2020;9;40.552875;Baja;PM₂.₅
+MinAmbiente;2020;9;38.96133333;Baja;PM₂.₅
+Estación móvil 7ma;2020;9;63.90406944;Alta;PM₂.₅
+Puente Aranda;2020;9;66.274375;Alta;PM₂.₅
+San Cristóbal;2020;9;29.14825662;Baja;PM₂.₅
+Suba;2020;9;46.75256338;Baja;PM₂.₅
+Tunal;2020;9;44.72699301;Baja;PM₂.₅
+Usaquén;2020;9;41.18607463;Baja;PM₂.₅
+Bolivia;2020;10;45.65927984;Baja;PM₂.₅
+Centro de Alto Rendimiento;2020;10;68.36710419;Alta;PM₂.₅
+Carvajal - Sevillana;2020;10;61.41081044;Media;PM₂.₅
+Ciudad Bolívar;2020;10;38.18102725;Baja;PM₂.₅
+Fontibón;2020;10;49.73621438;Media;PM₂.₅
+Guaymaral;2020;10;50.08424157;Media;PM₂.₅
+El Jazmín;2020;10;46.84312655;Baja;PM₂.₅
+Kennedy;2020;10;61.56202977;Media;PM₂.₅
+Las Ferias;2020;10;42.03289581;Baja;PM₂.₅
+MinAmbiente;2020;10;48.9724;Baja;PM₂.₅
+Estación móvil 7ma;2020;10;51.60202977;Media;PM₂.₅
+Puente Aranda;2020;10;47.77932157;Baja;PM₂.₅
+San Cristóbal;2020;10;48.14038123;Baja;PM₂.₅
+Suba;2020;10;58.86061058;Media;PM₂.₅
+Tunal;2020;10;47.22017266;Baja;PM₂.₅
+Usaquén;2020;10;43.58399083;Baja;PM₂.₅
+Usme;2020;10;54.09287671;Media;PM₂.₅
+Bolivia;2020;11;61.88517483;Media;PM₂.₅
+Centro de Alto Rendimiento;2020;11;91.248375;Alta;PM₂.₅
+Carvajal - Sevillana;2020;11;66.051728;Alta;PM₂.₅
+Ciudad Bolívar;2020;11;54.6559157;Media;PM₂.₅
+Fontibón;2020;11;61.10521558;Media;PM₂.₅
+Guaymaral;2020;11;70.32077519;Alta;PM₂.₅
+El Jazmín;2020;11;60.70185286;Media;PM₂.₅
+Kennedy;2020;11;68.88020833;Alta;PM₂.₅
+Las Ferias;2020;11;57.61836111;Media;PM₂.₅
+MinAmbiente;2020;11;74.02344444;Alta;PM₂.₅
+Estación móvil 7ma;2020;11;54.49061111;Media;PM₂.₅
+Puente Aranda;2020;11;61.78277778;Media;PM₂.₅
+San Cristóbal;2020;11;80.51423611;Alta;PM₂.₅
+Suba;2020;11;83.00398045;Alta;PM₂.₅
+Tunal;2020;11;58.28722714;Media;PM₂.₅
+Usaquén;2020;11;62.58516667;Alta;PM₂.₅
+Bolivia;2020;12;52.26215022;Media;PM₂.₅
+Centro de Alto Rendimiento;2020;12;104.6229839;Alta;PM₂.₅
+Carvajal - Sevillana;2020;12;61.62455645;Media;PM₂.₅
+Ciudad Bolívar;2020;12;50.82078488;Media;PM₂.₅
+Fontibón;2020;12;53.26137281;Media;PM₂.₅
+Guaymaral;2020;12;43.46586207;Baja;PM₂.₅
+El Jazmín;2020;12;56.38105263;Media;PM₂.₅
+Kennedy;2020;12;70.55478495;Alta;PM₂.₅
+Las Ferias;2020;12;55.92600275;Media;PM₂.₅
+MinAmbiente;2020;12;77.65737197;Alta;PM₂.₅
+Estación móvil 7ma;2020;12;54.39291372;Media;PM₂.₅
+Puente Aranda;2020;12;55.97778226;Media;PM₂.₅
+San Cristóbal;2020;12;76.61545209;Alta;PM₂.₅
+Suba;2020;12;79.1301776;Alta;PM₂.₅
+Tunal;2020;12;51.84879937;Media;PM₂.₅
+Usaquén;2020;12;44.60411683;Baja;PM₂.₅
+Bolivia;2021;1;56.12790604;Media;PM₂.₅
+Centro de Alto Rendimiento;2021;1;49.74191946;Media;PM₂.₅
+Carvajal - Sevillana;2021;1;99.99613506;Alta;PM₂.₅
+Ciudad Bolívar;2021;1;42.43795148;Baja;PM₂.₅
+Fontibón;2021;1;63.37201389;Alta;PM₂.₅
+Guaymaral;2021;1;55.67495302;Media;PM₂.₅
+El Jazmín;2021;1;67.57990385;Alta;PM₂.₅
+Kennedy;2021;1;70.52585831;Alta;PM₂.₅
+Las Ferias;2021;1;63.0992633;Alta;PM₂.₅
+MinAmbiente;2021;1;52.46907407;Media;PM₂.₅
+Estación móvil 7ma;2021;1;56.04209396;Media;PM₂.₅
+Puente Aranda;2021;1;68.23190604;Alta;PM₂.₅
+San Cristóbal;2021;1;62.44465306;Alta;PM₂.₅
+Suba;2021;1;47.3048011;Baja;PM₂.₅
+Tunal;2021;1;49.796393;Media;PM₂.₅
+Usaquén;2021;1;45.85695055;Baja;PM₂.₅
+Usme;2021;1;44.62729636;Baja;PM₂.₅
+Bolivia;2021;2;60.53056548;Media;PM₂.₅
+Centro de Alto Rendimiento;2021;2;54.33208333;Media;PM₂.₅
+Carvajal - Sevillana;2021;2;101.6586607;Alta;PM₂.₅
+Ciudad Bolívar;2021;2;50.65165906;Media;PM₂.₅
+Fontibón;2021;2;65.7203125;Alta;PM₂.₅
+Guaymaral;2021;2;58.84607143;Media;PM₂.₅
+El Jazmín;2021;2;58.24289406;Media;PM₂.₅
+Kennedy;2021;2;67.30431548;Alta;PM₂.₅
+Las Ferias;2021;2;72.45963691;Alta;PM₂.₅
+MinAmbiente;2021;2;54.42348214;Media;PM₂.₅
+Estación móvil 7ma;2021;2;59.18971599;Media;PM₂.₅
+Puente Aranda;2021;2;73.69412481;Alta;PM₂.₅
+San Cristóbal;2021;2;74.98943049;Alta;PM₂.₅
+Suba;2021;2;56.2560815;Media;PM₂.₅
+Tunal;2021;2;58.32781764;Media;PM₂.₅
+Usaquén;2021;2;55.51458771;Media;PM₂.₅
+Usme;2021;2;45.62989967;Baja;PM₂.₅
+Bolivia;2021;3;67.06366485;Alta;PM₂.₅
+Centro de Alto Rendimiento;2021;3;53.10772049;Media;PM₂.₅
+Carvajal - Sevillana;2021;3;58.17357143;Media;PM₂.₅
+Ciudad Bolívar;2021;3;67.78316147;Alta;PM₂.₅
+Fontibón;2021;3;59.64774898;Media;PM₂.₅
+Guaymaral;2021;3;66.55922659;Alta;PM₂.₅
+El Jazmín;2021;3;51.7647619;Media;PM₂.₅
+Kennedy;2021;3;76.20849389;Alta;PM₂.₅
+Las Ferias;2021;3;59.54169421;Media;PM₂.₅
+MinAmbiente;2021;3;58.22790761;Media;PM₂.₅
+Estación móvil 7ma;2021;3;79.10542974;Alta;PM₂.₅
+Puente Aranda;2021;3;81.02849448;Alta;PM₂.₅
+San Cristóbal;2021;3;56.42212796;Media;PM₂.₅
+Suba;2021;3;59.59142259;Media;PM₂.₅
+Tunal;2021;3;62.99636111;Alta;PM₂.₅
+Usaquén;2021;3;45.2636976;Baja;PM₂.₅
+Usme;2021;3;60.41214047;Media;PM₂.₅
+Bolivia;2021;4;50.74158333;Media;PM₂.₅
+Centro de Alto Rendimiento;2021;4;43.62112376;Baja;PM₂.₅
+Carvajal - Sevillana;2021;4;55.03571023;Media;PM₂.₅
+Ciudad Bolívar;2021;4;52.43760962;Media;PM₂.₅
+Fontibón;2021;4;43.57315278;Baja;PM₂.₅
+Guaymaral;2021;4;47.58558333;Baja;PM₂.₅
+El Jazmín;2021;4;46.62933333;Baja;PM₂.₅
+Kennedy;2021;4;60.03626389;Media;PM₂.₅
+Las Ferias;2021;4;48.66215278;Baja;PM₂.₅
+MinAmbiente;2021;4;39.05616667;Baja;PM₂.₅
+Estación móvil 7ma;2021;4;48.84454798;Baja;PM₂.₅
+Puente Aranda;2021;4;57.33207574;Media;PM₂.₅
+San Cristóbal;2021;4;46.85339385;Baja;PM₂.₅
+Suba;2021;4;42.24525352;Baja;PM₂.₅
+Tunal;2021;4;40.53439236;Baja;PM₂.₅
+Usaquén;2021;4;33.196771;Baja;PM₂.₅
+Usme;2021;4;34.92230903;Baja;PM₂.₅
+Bolivia;2021;5;40.14177419;Baja;PM₂.₅
+Centro de Alto Rendimiento;2021;5;36.13177419;Baja;PM₂.₅
+Carvajal - Sevillana;2021;5;80.07884409;Alta;PM₂.₅
+Ciudad Bolívar;2021;5;46.36885445;Baja;PM₂.₅
+Fontibón;2021;5;40.05475628;Baja;PM₂.₅
+Guaymaral;2021;5;37.812786;Baja;PM₂.₅
+El Jazmín;2021;5;52.01075269;Media;PM₂.₅
+Kennedy;2021;5;41.01561404;Baja;PM₂.₅
+Las Ferias;2021;5;51.44848611;Media;PM₂.₅
+MinAmbiente;2021;5;35.75024806;Baja;PM₂.₅
+Estación móvil 7ma;2021;5;39.6011831;Baja;PM₂.₅
+Puente Aranda;2021;5;52.51658967;Media;PM₂.₅
+San Cristóbal;2021;5;58.09183735;Media;PM₂.₅
+Suba;2021;5;41.81237319;Baja;PM₂.₅
+Tunal;2021;5;36.22844852;Baja;PM₂.₅
+Usaquén;2021;5;38.48062389;Baja;PM₂.₅
+Usme;2021;5;31.76261317;Baja;PM₂.₅
+Bolivia;2021;6;44.89297222;Baja;PM₂.₅
+Centro de Alto Rendimiento;2021;6;37.20925072;Baja;PM₂.₅
+Carvajal - Sevillana;2021;6;87.92026536;Alta;PM₂.₅
+Ciudad Bolívar;2021;6;50.33243056;Media;PM₂.₅
+Fontibón;2021;6;55.76161111;Media;PM₂.₅
+Guaymaral;2021;6;49.40101389;Baja;PM₂.₅
+El Jazmín;2021;6;22.29;Baja;PM₂.₅
+Kennedy;2021;6;46.23813202;Baja;PM₂.₅
+Las Ferias;2021;6;55.39386623;Media;PM₂.₅
+MinAmbiente;2021;6;40.62973611;Baja;PM₂.₅
+Estación móvil 7ma;2021;6;39.80691771;Baja;PM₂.₅
+Puente Aranda;2021;6;56.0678733;Media;PM₂.₅
+San Cristóbal;2021;6;61.79357245;Media;PM₂.₅
+Suba;2021;6;38.91343137;Baja;PM₂.₅
+Tunal;2021;6;41.47572831;Baja;PM₂.₅
+Usaquén;2021;6;40.83894422;Baja;PM₂.₅
+Usme;2021;6;25.79208426;Baja;PM₂.₅
+Bolivia;2021;7;30.42944966;Baja;PM₂.₅
+Centro de Alto Rendimiento;2021;7;26.6878255;Baja;PM₂.₅
+Carvajal - Sevillana;2021;7;79.12503608;Alta;PM₂.₅
+Ciudad Bolívar;2021;7;35.44690027;Baja;PM₂.₅
+Fontibón;2021;7;42.04055233;Baja;PM₂.₅
+Guaymaral;2021;7;29.05736913;Baja;PM₂.₅
+El Jazmín;2021;7;28.89051421;Baja;PM₂.₅
+Kennedy;2021;7;15.8299115;Baja;PM₂.₅
+Las Ferias;2021;7;41.72676152;Baja;PM₂.₅
+MinAmbiente;2021;7;28.94065772;Baja;PM₂.₅
+Estación móvil 7ma;2021;7;30.80774629;Baja;PM₂.₅
+Puente Aranda;2021;7;46.7306;Baja;PM₂.₅
+San Cristóbal;2021;7;51.28518006;Media;PM₂.₅
+Suba;2021;7;27.08434426;Baja;PM₂.₅
+Tunal;2021;7;29.95278008;Baja;PM₂.₅
+Usaquén;2021;7;26.42254747;Baja;PM₂.₅
+Usme;2021;7;17.1498;Baja;PM₂.₅
+Bolivia;2021;8;47.22876344;Baja;PM₂.₅
+Centro de Alto Rendimiento;2021;8;42.1513459;Baja;PM₂.₅
+Carvajal - Sevillana;2021;8;86.50282258;Alta;PM₂.₅
+Ciudad Bolívar;2021;8;50.64967049;Media;PM₂.₅
+Fontibón;2021;8;58.93385735;Media;PM₂.₅
+Guaymaral;2021;8;38.40889785;Baja;PM₂.₅
+El Jazmín;2021;8;45.00111559;Baja;PM₂.₅
+Kennedy;2021;8;24.96139466;Baja;PM₂.₅
+Las Ferias;2021;8;64.14637097;Alta;PM₂.₅
+MinAmbiente;2021;8;46.35174731;Baja;PM₂.₅
+Estación móvil 7ma;2021;8;34.91422402;Baja;PM₂.₅
+Puente Aranda;2021;8;56.2958457;Media;PM₂.₅
+San Cristóbal;2021;8;64.58607445;Alta;PM₂.₅
+Suba;2021;8;38.8663939;Baja;PM₂.₅
+Tunal;2021;8;37.88204576;Baja;PM₂.₅
+Usaquén;2021;8;36.70824417;Baja;PM₂.₅
+Usme;2021;8;27.25630542;Baja;PM₂.₅
+Bolivia;2021;9;52.56475;Media;PM₂.₅
+Centro de Alto Rendimiento;2021;9;41.422125;Baja;PM₂.₅
+Carvajal - Sevillana;2021;9;107.4454167;Alta;PM₂.₅
+Ciudad Bolívar;2021;9;52.064375;Media;PM₂.₅
+Colina;2021;9;40.18671141;Baja;PM₂.₅
+Fontibón;2021;9;55.63364407;Media;PM₂.₅
+Guaymaral;2021;9;47.37359722;Baja;PM₂.₅
+El Jazmín;2021;9;48.81220833;Baja;PM₂.₅
+Kennedy;2021;9;32.19331839;Baja;PM₂.₅
+Las Ferias;2021;9;60.61590278;Media;PM₂.₅
+MinAmbiente;2021;9;49.81534722;Media;PM₂.₅
+Estación móvil 7ma;2021;9;36.80002782;Baja;PM₂.₅
+Móvil Fontibón;2021;9;53.81019231;Media;PM₂.₅
+Puente Aranda;2021;9;52.10578431;Media;PM₂.₅
+San Cristóbal;2021;9;64.13029503;Alta;PM₂.₅
+Suba;2021;9;42.88254261;Baja;PM₂.₅
+Tunal;2021;9;45.2245;Baja;PM₂.₅
+Usaquén;2021;9;39.97240612;Baja;PM₂.₅
+Usme;2021;9;34.07722874;Baja;PM₂.₅
+Bolivia;2021;10;54.93719086;Media;PM₂.₅
+Centro de Alto Rendimiento;2021;10;54.58030914;Media;PM₂.₅
+Carvajal - Sevillana;2021;10;114.9034677;Alta;PM₂.₅
+Ciudad Bolívar;2021;10;65.83952957;Alta;PM₂.₅
+Colina;2021;10;51.12150838;Media;PM₂.₅
+Fontibón;2021;10;44.42803763;Baja;PM₂.₅
+Guaymaral;2021;10;62.30235215;Media;PM₂.₅
+El Jazmín;2021;10;53.34241667;Media;PM₂.₅
+Kennedy;2021;10;47.77335211;Baja;PM₂.₅
+Las Ferias;2021;10;62.16301075;Media;PM₂.₅
+MinAmbiente;2021;10;69.88087366;Alta;PM₂.₅
+Estación móvil 7ma;2021;10;56.50102151;Media;PM₂.₅
+Puente Aranda;2021;10;54.73840054;Media;PM₂.₅
+San Cristóbal;2021;10;69.5902957;Alta;PM₂.₅
+Suba;2021;10;70.4625;Alta;PM₂.₅
+Tunal;2021;10;49.57325269;Media;PM₂.₅
+Usaquén;2021;10;52.30202957;Media;PM₂.₅
+Usme;2021;10;58.58265857;Media;PM₂.₅
+Bolivia;2021;11;62.15329167;Media;PM₂.₅
+Centro de Alto Rendimiento;2021;11;62.38329167;Media;PM₂.₅
+Carvajal - Sevillana;2021;11;113.50525;Alta;PM₂.₅
+Ciudad Bolívar;2021;11;74.82713881;Alta;PM₂.₅
+Colina;2021;11;58.99964684;Media;PM₂.₅
+Fontibón;2021;11;54.2030791;Media;PM₂.₅
+Guaymaral;2021;11;67.24018056;Alta;PM₂.₅
+El Jazmín;2021;11;61.29294282;Media;PM₂.₅
+Kennedy;2021;11;59.70811239;Media;PM₂.₅
+Las Ferias;2021;11;69.74946457;Alta;PM₂.₅
+MinAmbiente;2021;11;75.40790278;Alta;PM₂.₅
+Estación móvil 7ma;2021;11;65.93791377;Alta;PM₂.₅
+Puente Aranda;2021;11;60.0982659;Media;PM₂.₅
+San Cristóbal;2021;11;71.46114365;Alta;PM₂.₅
+Suba;2021;11;68.63589337;Alta;PM₂.₅
+Tunal;2021;11;62.6559388;Alta;PM₂.₅
+Usaquén;2021;11;62.43799157;Alta;PM₂.₅
+Usme;2021;11;67.70152235;Alta;PM₂.₅
+Bolivia;2021;12;64.88567204;Alta;PM₂.₅
+Centro de Alto Rendimiento;2021;12;61.85247312;Media;PM₂.₅
+Carvajal - Sevillana;2021;12;116.4932571;Alta;PM₂.₅
+Ciudad Bolívar;2021;12;77.80501344;Alta;PM₂.₅
+Colina;2021;12;54.65362963;Media;PM₂.₅
+Fontibón;2021;12;50.79880376;Media;PM₂.₅
+Guaymaral;2021;12;71.94444892;Alta;PM₂.₅
+El Jazmín;2021;12;62.75532432;Alta;PM₂.₅
+Kennedy;2021;12;51.84771429;Media;PM₂.₅
+Las Ferias;2021;12;67.25668555;Alta;PM₂.₅
+MinAmbiente;2021;12;79.17420699;Alta;PM₂.₅
+Estación móvil 7ma;2021;12;63.23240591;Alta;PM₂.₅
+Puente Aranda;2021;12;60.54;Media;PM₂.₅
+San Cristóbal;2021;12;69.46314516;Alta;PM₂.₅
+Suba;2021;12;68.12409946;Alta;PM₂.₅
+Tunal;2021;12;64.12259758;Alta;PM₂.₅
+Usaquén;2021;12;62.62843056;Alta;PM₂.₅
+Usme;2021;12;61.14501344;Media;PM₂.₅
+Bolivia;2022;1;62.89362416;Alta;PM₂.₅
+Centro de Alto Rendimiento;2022;1;59.89280537;Media;PM₂.₅
+Ciudad Bolívar;2022;1;74.70025503;Alta;PM₂.₅
+Colina;2022;1;48.91332886;Baja;PM₂.₅
+Fontibón;2022;1;72.90995973;Alta;PM₂.₅
+Guaymaral;2022;1;59.29986577;Media;PM₂.₅
+El Jazmín;2022;1;64.2940327;Alta;PM₂.₅
+Kennedy;2022;1;74.61477852;Alta;PM₂.₅
+Las Ferias;2022;1;61.8910604;Media;PM₂.₅
+MinAmbiente;2022;1;62.56422819;Alta;PM₂.₅
+Estación móvil 7ma;2022;1;67.53477852;Alta;PM₂.₅
+Puente Aranda;2022;1;61.08572005;Media;PM₂.₅
+San Cristóbal;2022;1;70.89199721;Alta;PM₂.₅
+Suba;2022;1;64.30744027;Alta;PM₂.₅
+Tunal;2022;1;57.47381089;Media;PM₂.₅
+Usaquén;2022;1;49.58888469;Media;PM₂.₅
+Usme;2022;1;65.43648208;Alta;PM₂.₅
+Bolivia;2022;2;70.41191153;Alta;PM₂.₅
+Centro de Alto Rendimiento;2022;2;70.33619048;Alta;PM₂.₅
+Carvajal - Sevillana;2022;2;74.62666667;Alta;PM₂.₅
+Ciudad Bolívar;2022;2;85.65991071;Alta;PM₂.₅
+Colina;2022;2;60.53958333;Media;PM₂.₅
+Fontibón;2022;2;82.94071429;Alta;PM₂.₅
+Guaymaral;2022;2;67.94599702;Alta;PM₂.₅
+El Jazmín;2022;2;77.57974702;Alta;PM₂.₅
+Kennedy;2022;2;81.50135417;Alta;PM₂.₅
+Las Ferias;2022;2;74.69379363;Alta;PM₂.₅
+MinAmbiente;2022;2;75.84535022;Alta;PM₂.₅
+Estación móvil 7ma;2022;2;80.82255605;Alta;PM₂.₅
+Puente Aranda;2022;2;71.52503852;Alta;PM₂.₅
+San Cristóbal;2022;2;71.34100299;Alta;PM₂.₅
+Suba;2022;2;70.05432739;Alta;PM₂.₅
+Tunal;2022;2;68.00897898;Alta;PM₂.₅
+Usaquén;2022;2;64.90131045;Alta;PM₂.₅
+Usme;2022;2;62.90365422;Alta;PM₂.₅
+Bolivia;2022;3;63.36290984;Alta;PM₂.₅
+Centro de Alto Rendimiento;2022;3;59.03512097;Media;PM₂.₅
+Carvajal - Sevillana;2022;3;54.94947368;Media;PM₂.₅
+Ciudad Bolívar;2022;3;71.87245968;Alta;PM₂.₅
+Colina;2022;3;52.90014785;Media;PM₂.₅
+Fontibón;2022;3;76.8734543;Alta;PM₂.₅
+Guaymaral;2022;3;62.19770161;Media;PM₂.₅
+El Jazmín;2022;3;67.75724462;Alta;PM₂.₅
+Kennedy;2022;3;79.32663073;Alta;PM₂.₅
+Las Ferias;2022;3;65.87651494;Alta;PM₂.₅
+MinAmbiente;2022;3;64.74918011;Alta;PM₂.₅
+Estación móvil 7ma;2022;3;69.62168011;Alta;PM₂.₅
+Puente Aranda;2022;3;66.49072581;Alta;PM₂.₅
+San Cristóbal;2022;3;65.74678862;Alta;PM₂.₅
+Suba;2022;3;65.40847059;Alta;PM₂.₅
+Tunal;2022;3;66.40075574;Alta;PM₂.₅
+Usaquén;2022;3;61.18053977;Media;PM₂.₅
+Usme;2022;3;60.58537984;Media;PM₂.₅
+Bolivia;2022;4;59.97567185;Media;PM₂.₅
+Centro de Alto Rendimiento;2022;4;54.94125;Media;PM₂.₅
+Carvajal - Sevillana;2022;4;55.78;Media;PM₂.₅
+Ciudad Bolívar;2022;4;64.68451389;Alta;PM₂.₅
+Colina;2022;4;47.051375;Baja;PM₂.₅
+Fontibón;2022;4;70.10546995;Alta;PM₂.₅
+Guaymaral;2022;4;56.09577982;Media;PM₂.₅
+El Jazmín;2022;4;59.01966667;Media;PM₂.₅
+Kennedy;2022;4;68.66976157;Alta;PM₂.₅
+Las Ferias;2022;4;58.65463679;Media;PM₂.₅
+MinAmbiente;2022;4;60.4576848;Media;PM₂.₅
+Estación móvil 7ma;2022;4;63.02939219;Alta;PM₂.₅
+Puente Aranda;2022;4;58.66266573;Media;PM₂.₅
+San Cristóbal;2022;4;58.17157734;Media;PM₂.₅
+Suba;2022;4;59.24487179;Media;PM₂.₅
+Tunal;2022;4;56.54228095;Media;PM₂.₅
+Usaquén;2022;4;55.87928058;Media;PM₂.₅
+Usme;2022;4;52.9945611;Media;PM₂.₅
+Bolivia;2022;5;47.24963514;Baja;PM₂.₅
+Centro de Alto Rendimiento;2022;5;41.48630934;Baja;PM₂.₅
+Carvajal - Sevillana;2022;5;38.4515935;Baja;PM₂.₅
+Ciudad Bolívar;2022;5;52.09266129;Media;PM₂.₅
+Colina;2022;5;31.85672043;Baja;PM₂.₅
+Fontibón;2022;5;52.06810484;Media;PM₂.₅
+Guaymaral;2022;5;57.34885753;Media;PM₂.₅
+El Jazmín;2022;5;44.26920378;Baja;PM₂.₅
+Kennedy;2022;5;44.71611111;Baja;PM₂.₅
+Las Ferias;2022;5;44.07672222;Baja;PM₂.₅
+MinAmbiente;2022;5;51.59684831;Media;PM₂.₅
+Estación móvil 7ma;2022;5;83.2974121;Alta;PM₂.₅
+Móvil Fontibón;2022;5;33.66513725;Baja;PM₂.₅
+Puente Aranda;2022;5;59.46287101;Media;PM₂.₅
+San Cristóbal;2022;5;44.89761773;Baja;PM₂.₅
+Suba;2022;5;58.02209239;Media;PM₂.₅
+Tunal;2022;5;49.11289269;Baja;PM₂.₅
+Usaquén;2022;5;44.69485628;Baja;PM₂.₅
+Usme;2022;5;32.51599415;Baja;PM₂.₅
+Bolivia;2022;6;49.35981229;Baja;PM₂.₅
+Centro de Alto Rendimiento;2022;6;50.86296928;Media;PM₂.₅
+Carvajal - Sevillana;2022;6;44.51100683;Baja;PM₂.₅
+Ciudad Bolívar;2022;6;58.33353846;Media;PM₂.₅
+Colina;2022;6;47.65134146;Baja;PM₂.₅
+Fontibón;2022;6;55.14947099;Media;PM₂.₅
+Guaymaral;2022;6;64.15170648;Alta;PM₂.₅
+El Jazmín;2022;6;51.1767637;Media;PM₂.₅
+Kennedy;2022;6;51.94895349;Media;PM₂.₅
+Las Ferias;2022;6;49.74789474;Media;PM₂.₅
+MinAmbiente;2022;6;52.30074074;Media;PM₂.₅
+Estación móvil 7ma;2022;6;94.68920078;Alta;PM₂.₅
+Móvil Fontibón;2022;6;48.81780193;Baja;PM₂.₅
+Puente Aranda;2022;6;63.52712891;Alta;PM₂.₅
+San Cristóbal;2022;6;49.81945098;Media;PM₂.₅
+Suba;2022;6;59.88953441;Media;PM₂.₅
+Tunal;2022;6;46.05421053;Baja;PM₂.₅
+Usaquén;2022;6;45.89175439;Baja;PM₂.₅
+Usme;2022;6;42.74669371;Baja;PM₂.₅
+Bolivia;2022;7;44.18269747;Baja;PM₂.₅
+Centro de Alto Rendimiento;2022;7;39.80435257;Baja;PM₂.₅
+Carvajal - Sevillana;2022;7;86.743808;Alta;PM₂.₅
+Ciudad Bolívar;2022;7;41.66944954;Baja;PM₂.₅
+Colina;2022;7;28.36163609;Baja;PM₂.₅
+Fontibón;2022;7;49.50266564;Baja;PM₂.₅
+Guaymaral;2022;7;40.49894558;Baja;PM₂.₅
+El Jazmín;2022;7;39.99474006;Baja;PM₂.₅
+Kennedy;2022;7;53.81172783;Media;PM₂.₅
+Las Ferias;2022;7;37.56082695;Baja;PM₂.₅
+MinAmbiente;2022;7;37.41185299;Baja;PM₂.₅
+Estación móvil 7ma;2022;7;50.88204893;Media;PM₂.₅
+Móvil Fontibón;2022;7;61.57847095;Media;PM₂.₅
+Puente Aranda;2022;7;39.38949541;Baja;PM₂.₅
+San Cristóbal;2022;7;34.76119355;Baja;PM₂.₅
+Suba;2022;7;44.51233487;Baja;PM₂.₅
+Tunal;2022;7;50.48150706;Media;PM₂.₅
+Usaquén;2022;7;28.60800971;Baja;PM₂.₅
+Usme;2022;7;22.83736948;Baja;PM₂.₅
+Bolivia;2022;8;50.89705645;Media;PM₂.₅
+Centro de Alto Rendimiento;2022;8;40.87278226;Baja;PM₂.₅
+Carvajal - Sevillana;2022;8;88.02641129;Alta;PM₂.₅
+Ciudad Bolívar;2022;8;51.79185484;Media;PM₂.₅
+Colina;2022;8;34.84459677;Baja;PM₂.₅
+Fontibón;2022;8;58.18430108;Media;PM₂.₅
+Guaymaral;2022;8;48.99005376;Baja;PM₂.₅
+El Jazmín;2022;8;45.26030914;Baja;PM₂.₅
+Kennedy;2022;8;54.91886457;Media;PM₂.₅
+Las Ferias;2022;8;43.08211022;Baja;PM₂.₅
+MinAmbiente;2022;8;43.46784447;Baja;PM₂.₅
+Estación móvil 7ma;2022;8;61.1134543;Media;PM₂.₅
+Móvil Fontibón;2022;8;55.63109164;Media;PM₂.₅
+Puente Aranda;2022;8;39.50576455;Baja;PM₂.₅
+San Cristóbal;2022;8;43.03475279;Baja;PM₂.₅
+Suba;2022;8;52.39482527;Media;PM₂.₅
+Tunal;2022;8;49.50954795;Baja;PM₂.₅
+Usaquén;2022;8;34.15417034;Baja;PM₂.₅
+Usme;2022;8;24.66005376;Baja;PM₂.₅
+Bolivia;2022;9;63.75188889;Alta;PM₂.₅
+Centro de Alto Rendimiento;2022;9;57.22581944;Media;PM₂.₅
+Carvajal - Sevillana;2022;9;100.5491944;Alta;PM₂.₅
+Ciudad Bolívar;2022;9;66.6545;Alta;PM₂.₅
+Colina;2022;9;47.37161111;Baja;PM₂.₅
+Fontibón;2022;9;67.97043056;Alta;PM₂.₅
+Guaymaral;2022;9;63.26158333;Alta;PM₂.₅
+El Jazmín;2022;9;62.20009722;Media;PM₂.₅
+Kennedy;2022;9;63.46674221;Alta;PM₂.₅
+Las Ferias;2022;9;55.4535;Media;PM₂.₅
+MinAmbiente;2022;9;61.60434722;Media;PM₂.₅
+Estación móvil 7ma;2022;9;79.61886555;Alta;PM₂.₅
+Móvil Fontibón;2022;9;64.34283453;Alta;PM₂.₅
+Puente Aranda;2022;9;54.57076164;Media;PM₂.₅
+San Cristóbal;2022;9;53.55350254;Media;PM₂.₅
+Suba;2022;9;62.63709859;Alta;PM₂.₅
+Tunal;2022;9;60.07033033;Media;PM₂.₅
+Usaquén;2022;9;51.67182114;Media;PM₂.₅
+Usme;2022;9;55.4183715;Media;PM₂.₅
+Bolivia;2022;10;56.76405914;Media;PM₂.₅
+Centro de Alto Rendimiento;2022;10;53.09033602;Media;PM₂.₅
+Carvajal - Sevillana;2022;10;105.5229435;Alta;PM₂.₅
+Ciudad Bolívar;2022;10;62.24956989;Media;PM₂.₅
+Colina;2022;10;40.66783602;Baja;PM₂.₅
+Fontibón;2022;10;58.13525538;Media;PM₂.₅
+Guaymaral;2022;10;56.45230559;Media;PM₂.₅
+El Jazmín;2022;10;59.52395161;Media;PM₂.₅
+Kennedy;2022;10;59.85173387;Media;PM₂.₅
+Las Ferias;2022;10;52.88247978;Media;PM₂.₅
+MinAmbiente;2022;10;52.65530864;Media;PM₂.₅
+Estación móvil 7ma;2022;10;63.82917598;Alta;PM₂.₅
+Móvil Fontibón;2022;10;65.23159946;Alta;PM₂.₅
+Puente Aranda;2022;10;53.35084906;Media;PM₂.₅
+San Cristóbal;2022;10;55.24419919;Media;PM₂.₅
+Suba;2022;10;60.13855989;Media;PM₂.₅
+Tunal;2022;10;63.66561905;Alta;PM₂.₅
+Usaquén;2022;10;44.52632184;Baja;PM₂.₅
+Usme;2022;10;54.90473333;Media;PM₂.₅
+Bolivia;2022;11;60.19272222;Media;PM₂.₅
+Centro de Alto Rendimiento;2022;11;59.82325;Media;PM₂.₅
+Carvajal - Sevillana;2022;11;107.7991389;Alta;PM₂.₅
+Ciudad Bolívar;2022;11;67.51406944;Alta;PM₂.₅
+Colina;2022;11;47.49819444;Baja;PM₂.₅
+Fontibón;2022;11;62.55427778;Alta;PM₂.₅
+Guaymaral;2022;11;58.41356546;Media;PM₂.₅
+El Jazmín;2022;11;67.2003592;Alta;PM₂.₅
+Kennedy;2022;11;69.78673611;Alta;PM₂.₅
+Las Ferias;2022;11;59.82927778;Media;PM₂.₅
+MinAmbiente;2022;11;60.889625;Media;PM₂.₅
+Estación móvil 7ma;2022;11;71.94533426;Alta;PM₂.₅
+Móvil Fontibón;2022;11;68.90594101;Alta;PM₂.₅
+Puente Aranda;2022;11;62.8525036;Alta;PM₂.₅
+San Cristóbal;2022;11;58.0999376;Media;PM₂.₅
+Suba;2022;11;61.64431686;Media;PM₂.₅
+Tunal;2022;11;62.09547337;Media;PM₂.₅
+Usaquén;2022;11;55.25845878;Media;PM₂.₅
+Usme;2022;11;62.67258824;Alta;PM₂.₅
+Bolivia;2022;12;63.40354839;Alta;PM₂.₅
+Centro de Alto Rendimiento;2022;12;65.12106183;Alta;PM₂.₅
+Carvajal - Sevillana;2022;12;116.4069489;Alta;PM₂.₅
+Ciudad Bolívar;2022;12;75.26257182;Alta;PM₂.₅
+Colina;2022;12;49.4930914;Baja;PM₂.₅
+Fontibón;2022;12;67.17001344;Alta;PM₂.₅
+Guaymaral;2022;12;63.121;Alta;PM₂.₅
+El Jazmín;2022;12;74.06592087;Alta;PM₂.₅
+Kennedy;2022;12;86.47452957;Alta;PM₂.₅
+Las Ferias;2022;12;61.24944892;Media;PM₂.₅
+MinAmbiente;2022;12;64.26637097;Alta;PM₂.₅
+Estación móvil 7ma;2022;12;72.46581989;Alta;PM₂.₅
+Móvil Fontibón;2022;12;74.30045699;Alta;PM₂.₅
+Puente Aranda;2022;12;62.60990591;Alta;PM₂.₅
+San Cristóbal;2022;12;62.5010498;Alta;PM₂.₅
+Suba;2022;12;60.23967699;Media;PM₂.₅
+Tunal;2022;12;74.47837398;Alta;PM₂.₅
+Usaquén;2022;12;54.76347887;Media;PM₂.₅
+Usme;2022;12;60.90993475;Media;PM₂.₅
+Bolivia;2023;1;63.23891008;Alta;PM₂.₅
+Centro de Alto Rendimiento;2023;1;59.40680537;Media;PM₂.₅
+Carvajal - Sevillana;2023;1;101.1437047;Alta;PM₂.₅
+Ciudad Bolívar;2023;1;65.06750336;Alta;PM₂.₅
+Colina;2023;1;49.03174497;Baja;PM₂.₅
+Fontibón;2023;1;60.95166443;Media;PM₂.₅
+Guaymaral;2023;1;58.53272483;Media;PM₂.₅
+El Jazmín;2023;1;65.888297;Alta;PM₂.₅
+Kennedy;2023;1;75.21132886;Alta;PM₂.₅
+Las Ferias;2023;1;57.61534228;Media;PM₂.₅
+MinAmbiente;2023;1;55.36743624;Media;PM₂.₅
+Estación móvil 7ma;2023;1;63.94657718;Alta;PM₂.₅
+Móvil Fontibón;2023;1;64.044;Alta;PM₂.₅
+Puente Aranda;2023;1;54.48061745;Media;PM₂.₅
+San Cristóbal;2023;1;58.79508725;Media;PM₂.₅
+Suba;2023;1;59.07858871;Media;PM₂.₅
+Tunal;2023;1;70.90995957;Alta;PM₂.₅
+Usaquén;2023;1;49.50772028;Baja;PM₂.₅
+Usme;2023;1;55.03392508;Media;PM₂.₅
+Bolivia;2023;2;71.53808036;Alta;PM₂.₅
+Centro de Alto Rendimiento;2023;2;72.16098336;Alta;PM₂.₅
+Carvajal - Sevillana;2023;2;124.351131;Alta;PM₂.₅
+Ciudad Bolívar;2023;2;72.9952459;Alta;PM₂.₅
+Colina;2023;2;53.16256798;Media;PM₂.₅
+Fontibón;2023;2;76.40783905;Alta;PM₂.₅
+Guaymaral;2023;2;64.37799107;Alta;PM₂.₅
+El Jazmín;2023;2;74.38510671;Alta;PM₂.₅
+Kennedy;2023;2;91.40103916;Alta;PM₂.₅
+Las Ferias;2023;2;67.04532738;Alta;PM₂.₅
+MinAmbiente;2023;2;62.31818452;Media;PM₂.₅
+Estación móvil 7ma;2023;2;76.35824405;Alta;PM₂.₅
+Móvil Fontibón;2023;2;83.9948806;Alta;PM₂.₅
+Puente Aranda;2023;2;69.75625187;Alta;PM₂.₅
+San Cristóbal;2023;2;65.50982732;Alta;PM₂.₅
+Suba;2023;2;78.53278547;Alta;PM₂.₅
+Tunal;2023;2;63.71454128;Alta;PM₂.₅
+Usaquén;2023;2;59.07650741;Media;PM₂.₅
+Usme;2023;2;64.22841026;Alta;PM₂.₅
+Bolivia;2023;3;67.08682796;Alta;PM₂.₅
+Centro de Alto Rendimiento;2023;3;65.47594086;Alta;PM₂.₅
+Carvajal - Sevillana;2023;3;112.735336;Alta;PM₂.₅
+Ciudad Bolívar;2023;3;70.3986828;Alta;PM₂.₅
+Colina;2023;3;57.67629032;Media;PM₂.₅
+Fontibón;2023;3;69.62893733;Alta;PM₂.₅
+Guaymaral;2023;3;62.38614247;Alta;PM₂.₅
+El Jazmín;2023;3;69.83008065;Alta;PM₂.₅
+Kennedy;2023;3;90.66552419;Alta;PM₂.₅
+Las Ferias;2023;3;65.11291667;Alta;PM₂.₅
+MinAmbiente;2023;3;64.59270525;Alta;PM₂.₅
+Estación móvil 7ma;2023;3;76.1015427;Alta;PM₂.₅
+Móvil Fontibón;2023;3;68.41356183;Alta;PM₂.₅
+Puente Aranda;2023;3;62.77780619;Alta;PM₂.₅
+San Cristóbal;2023;3;64.54091644;Alta;PM₂.₅
+Suba;2023;3;71.20237964;Alta;PM₂.₅
+Tunal;2023;3;80.39844384;Alta;PM₂.₅
+Usaquén;2023;3;58.93602356;Media;PM₂.₅
+Usme;2023;3;64.83987179;Alta;PM₂.₅
+Bolivia;2023;4;63.94254167;Alta;PM₂.₅
+Centro de Alto Rendimiento;2023;4;60.35331944;Media;PM₂.₅
+Carvajal - Sevillana;2023;4;95.93781944;Alta;PM₂.₅
+Ciudad Bolívar;2023;4;63.52002778;Alta;PM₂.₅
+Colina;2023;4;51.35681944;Media;PM₂.₅
+Fontibón;2023;4;65.4025;Alta;PM₂.₅
+Guaymaral;2023;4;54.85267782;Media;PM₂.₅
+El Jazmín;2023;4;62.09240278;Media;PM₂.₅
+Kennedy;2023;4;70.25831944;Alta;PM₂.₅
+Las Ferias;2023;4;57.21933333;Media;PM₂.₅
+MinAmbiente;2023;4;55.61198611;Media;PM₂.₅
+Estación móvil 7ma;2023;4;67.25184722;Alta;PM₂.₅
+Móvil Fontibón;2023;4;69.2978025;Alta;PM₂.₅
+Puente Aranda;2023;4;57.47908206;Media;PM₂.₅
+San Cristóbal;2023;4;51.86840056;Media;PM₂.₅
+Suba;2023;4;60.60908206;Media;PM₂.₅
+Tunal;2023;4;70.44117318;Alta;PM₂.₅
+Usaquén;2023;4;46.3127208;Baja;PM₂.₅
+Usme;2023;4;48.61078704;Baja;PM₂.₅
+Bolivia;2023;5;48.35053763;Baja;PM₂.₅
+Centro de Alto Rendimiento;2023;5;42.55418011;Baja;PM₂.₅
+Carvajal - Sevillana;2023;5;91.66819892;Alta;PM₂.₅
+Ciudad Bolívar;2023;5;52.36947581;Media;PM₂.₅
+Colina;2023;5;34.24139785;Baja;PM₂.₅
+Fontibón;2023;5;52.10509409;Media;PM₂.₅
+Guaymaral;2023;5;46.03514825;Baja;PM₂.₅
+El Jazmín;2023;5;46.47952646;Baja;PM₂.₅
+Kennedy;2023;5;64.23848568;Alta;PM₂.₅
+Las Ferias;2023;5;43.84219086;Baja;PM₂.₅
+MinAmbiente;2023;5;40.3644086;Baja;PM₂.₅
+Estación móvil 7ma;2023;5;54.28264785;Media;PM₂.₅
+Móvil Fontibón;2023;5;61.3625;Media;PM₂.₅
+Puente Aranda;2023;5;41.51606183;Baja;PM₂.₅
+San Cristóbal;2023;5;33.74469136;Baja;PM₂.₅
+Suba;2023;5;46.92435967;Baja;PM₂.₅
+Tunal;2023;5;54.42025676;Media;PM₂.₅
+Usaquén;2023;5;28.95148252;Baja;PM₂.₅
+Usme;2023;5;36.43928237;Baja;PM₂.₅
+Bolivia;2023;6;31.9726087;Baja;PM₂.₅
+Centro de Alto Rendimiento;2023;6;26.7896875;Baja;PM₂.₅
+Carvajal - Sevillana;2023;6;82.74266462;Alta;PM₂.₅
+Ciudad Bolívar;2023;6;40.200625;Baja;PM₂.₅
+Colina;2023;6;22.00312588;Baja;PM₂.₅
+Fontibón;2023;6;34.51905573;Baja;PM₂.₅
+Guaymaral;2023;6;33.51763948;Baja;PM₂.₅
+El Jazmín;2023;6;31.24229485;Baja;PM₂.₅
+Kennedy;2023;6;51.91;Media;PM₂.₅
+Las Ferias;2023;6;31.06055556;Baja;PM₂.₅
+MinAmbiente;2023;6;26.44568182;Baja;PM₂.₅
+Estación móvil 7ma;2023;6;40.12238889;Baja;PM₂.₅
+Móvil Fontibón;2023;6;43.7688478;Baja;PM₂.₅
+Puente Aranda;2023;6;24.34895678;Baja;PM₂.₅
+San Cristóbal;2023;6;26.31749254;Baja;PM₂.₅
+Suba;2023;6;34.81859467;Baja;PM₂.₅
+Tunal;2023;6;35.4789141;Baja;PM₂.₅
+Usaquén;2023;6;22.09258;Baja;PM₂.₅
+Usme;2023;6;19.54079872;Baja;PM₂.₅
+Bolivia;2023;7;36.11805369;Baja;PM₂.₅
+Centro de Alto Rendimiento;2023;7;32.81174387;Baja;PM₂.₅
+Carvajal - Sevillana;2023;7;83.17304698;Alta;PM₂.₅
+Ciudad Bolívar;2023;7;34.60613423;Baja;PM₂.₅
+Colina;2023;7;24.63026846;Baja;PM₂.₅
+Fontibón;2023;7;45.95778523;Baja;PM₂.₅
+Guaymaral;2023;7;32.96783893;Baja;PM₂.₅
+El Jazmín;2023;7;33.30348118;Baja;PM₂.₅
+Kennedy;2023;7;48.04729496;Baja;PM₂.₅
+Las Ferias;2023;7;30.99074713;Baja;PM₂.₅
+MinAmbiente;2023;7;28.22087248;Baja;PM₂.₅
+Estación móvil 7ma;2023;7;43.06961074;Baja;PM₂.₅
+Móvil Fontibón;2023;7;53.96002685;Media;PM₂.₅
+Puente Aranda;2023;7;26.30029891;Baja;PM₂.₅
+San Cristóbal;2023;7;26.89556054;Baja;PM₂.₅
+Suba;2023;7;35.87445415;Baja;PM₂.₅
+Tunal;2023;7;31.04836524;Baja;PM₂.₅
+Usaquén;2023;7;24.64701169;Baja;PM₂.₅
+Usme;2023;7;21.39224806;Baja;PM₂.₅
+Bolivia;2023;8;45.34916667;Baja;PM₂.₅
+Centro de Alto Rendimiento;2023;8;39.45973118;Baja;PM₂.₅
+Carvajal - Sevillana;2023;8;86.73100806;Alta;PM₂.₅
+Ciudad Bolívar;2023;8;42.56127688;Baja;PM₂.₅
+Colina;2023;8;29.66729839;Baja;PM₂.₅
+Fontibón;2023;8;55.85038978;Media;PM₂.₅
+Guaymaral;2023;8;40.90762097;Baja;PM₂.₅
+El Jazmín;2023;8;37.83209677;Baja;PM₂.₅
+Kennedy;2023;8;49.19874828;Baja;PM₂.₅
+Las Ferias;2023;8;40.07137097;Baja;PM₂.₅
+MinAmbiente;2023;8;37.48272849;Baja;PM₂.₅
+Estación móvil 7ma;2023;8;51.99350806;Media;PM₂.₅
+Móvil Fontibón;2023;8;65.96378197;Alta;PM₂.₅
+Puente Aranda;2023;8;34.6758871;Baja;PM₂.₅
+San Cristóbal;2023;8;32.69767123;Baja;PM₂.₅
+Suba;2023;8;45.04623989;Baja;PM₂.₅
+Tunal;2023;8;43.83145604;Baja;PM₂.₅
+Usaquén;2023;8;30.04562974;Baja;PM₂.₅
+Usme;2023;8;35.47;Baja;PM₂.₅
+Bolivia;2023;9;51.92931944;Media;PM₂.₅
+Centro de Alto Rendimiento;2023;9;47.83381944;Baja;PM₂.₅
+Carvajal - Sevillana;2023;9;100.7390726;Alta;PM₂.₅
+Ciudad Bolívar;2023;9;64.38613668;Alta;PM₂.₅
+Colina;2023;9;38.58067647;Baja;PM₂.₅
+Fontibón;2023;9;64.53473907;Alta;PM₂.₅
+Guaymaral;2023;9;50.21526389;Media;PM₂.₅
+El Jazmín;2023;9;45.11029207;Baja;PM₂.₅
+Kennedy;2023;9;48.2515505;Baja;PM₂.₅
+Las Ferias;2023;9;47.22167135;Baja;PM₂.₅
+MinAmbiente;2023;9;47.04075314;Baja;PM₂.₅
+Estación móvil 7ma;2023;9;62.44555556;Alta;PM₂.₅
+Móvil Fontibón;2023;9;67.58285118;Alta;PM₂.₅
+Puente Aranda;2023;9;42.66478322;Baja;PM₂.₅
+San Cristóbal;2023;9;39.69694134;Baja;PM₂.₅
+Suba;2023;9;53.65758865;Media;PM₂.₅
+Tunal;2023;9;48.37510145;Baja;PM₂.₅
+Usaquén;2023;9;35.54892996;Baja;PM₂.₅
+Usme;2023;9;37.01886792;Baja;PM₂.₅
+Bolivia;2023;10;57.05911894;Media;PM₂.₅
+Centro de Alto Rendimiento;2023;10;55.218531;Media;PM₂.₅
+Carvajal - Sevillana;2023;10;102.9722312;Alta;PM₂.₅
+Ciudad Bolívar;2023;10;72.2844086;Alta;PM₂.₅
+Colina;2023;10;43.28155914;Baja;PM₂.₅
+Fontibón;2023;10;67.89141129;Alta;PM₂.₅
+Guaymaral;2023;10;52.56223118;Media;PM₂.₅
+El Jazmín;2023;10;57.21362903;Media;PM₂.₅
+Kennedy;2023;10;73.68297043;Alta;PM₂.₅
+Las Ferias;2023;10;54.97897681;Media;PM₂.₅
+MinAmbiente;2023;10;52.82755405;Media;PM₂.₅
+Estación móvil 7ma;2023;10;56.86695652;Media;PM₂.₅
+Móvil Fontibón;2023;10;57.16294355;Media;PM₂.₅
+Puente Aranda;2023;10;47.95665323;Baja;PM₂.₅
+San Cristóbal;2023;10;51.26723994;Media;PM₂.₅
+Suba;2023;10;55.49722598;Media;PM₂.₅
+Tunal;2023;10;50.51643551;Media;PM₂.₅
+Usaquén;2023;10;51.63899844;Media;PM₂.₅
+Usme;2023;10;61.32267442;Media;PM₂.₅
+Bolivia;2023;11;54.17281944;Media;PM₂.₅
+Centro de Alto Rendimiento;2023;11;43.10380556;Baja;PM₂.₅
+Carvajal - Sevillana;2023;11;97.85054167;Alta;PM₂.₅
+Ciudad Bolívar;2023;11;54.15426389;Media;PM₂.₅
+Colina;2023;11;39.29259722;Baja;PM₂.₅
+Fontibón;2023;11;63.837875;Alta;PM₂.₅
+Guaymaral;2023;11;50.70216667;Media;PM₂.₅
+El Jazmín;2023;11;51.37788889;Media;PM₂.₅
+Kennedy;2023;11;65.46459722;Alta;PM₂.₅
+Las Ferias;2023;11;50.98008475;Media;PM₂.₅
+MinAmbiente;2023;11;51.17919444;Media;PM₂.₅
+Estación móvil 7ma;2023;11;52.04647222;Media;PM₂.₅
+Móvil Fontibón;2023;11;62.85529167;Alta;PM₂.₅
+Puente Aranda;2023;11;42.64911111;Baja;PM₂.₅
+San Cristóbal;2023;11;41.46104167;Baja;PM₂.₅
+Suba;2023;11;52.02529248;Media;PM₂.₅
+Tunal;2023;11;53.10214888;Media;PM₂.₅
+Usaquén;2023;11;41.24799414;Baja;PM₂.₅
+Usme;2023;11;39.58147826;Baja;PM₂.₅
+Bolivia;2023;12;63.47591644;Alta;PM₂.₅
+Centro de Alto Rendimiento;2023;12;52.6398374;Media;PM₂.₅
+Carvajal - Sevillana;2023;12;100.1258235;Alta;PM₂.₅
+Ciudad Bolívar;2023;12;69.02791045;Alta;PM₂.₅
+Colina;2023;12;49.25786136;Baja;PM₂.₅
+Fontibón;2023;12;73.89209743;Alta;PM₂.₅
+Guaymaral;2023;12;53.70189702;Media;PM₂.₅
+El Jazmín;2023;12;64.53381868;Alta;PM₂.₅
+Kennedy;2023;12;76.86495961;Alta;PM₂.₅
+Las Ferias;2023;12;46.13449086;Baja;PM₂.₅
+MinAmbiente;2023;12;58.98960328;Media;PM₂.₅
+Estación móvil 7ma;2023;12;62.37921516;Media;PM₂.₅
+Móvil Fontibón;2023;12;54.34181818;Media;PM₂.₅
+Puente Aranda;2023;12;74.7652123;Alta;PM₂.₅
+San Cristóbal;2023;12;52.5640192;Media;PM₂.₅
+Suba;2023;12;54.38764045;Media;PM₂.₅
+Tunal;2023;12;65.22102599;Alta;PM₂.₅
+Usaquén;2023;12;56.72425034;Media;PM₂.₅
+Usme;2023;12;46.66931686;Baja;PM₂.₅
+Bolivia;2024;1;76.36;Alta;PM₂.₅
+Centro de Alto Rendimiento;2024;1;116.11;Alta;PM₂.₅
+Carvajal - Sevillana;2024;1;107.09;Alta;PM₂.₅
+Ciudad Bolívar;2024;1;74.9;Alta;PM₂.₅
+Colina;2024;1;72.24;Alta;PM₂.₅
+Fontibón;2024;1;62.5;Alta;PM₂.₅
+Guaymaral;2024;1;69.63;Alta;PM₂.₅
+Kennedy;2024;1;78.72;Alta;PM₂.₅
+MinAmbiente;2024;1;64.22;Alta;PM₂.₅
+Estación móvil 7ma;2024;1;13.02;Baja;PM₂.₅
+Móvil Fontibón;2024;1;72.65;Alta;PM₂.₅
+Puente Aranda;2024;1;48.29;Baja;PM₂.₅
+San Cristóbal;2024;1;81.26;Alta;PM₂.₅
+Suba;2024;1;88.7;Alta;PM₂.₅
+Tunal;2024;1;93.64;Alta;PM₂.₅
+Usaquén;2024;1;74.78;Alta;PM₂.₅
+Usme;2024;1;97.57;Alta;PM₂.₅
